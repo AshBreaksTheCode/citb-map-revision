@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CITB MAP test revision</title>
+<meta name="claude:search" content="A two-week revision kit for the CITB Health, Safety and Environment test for Managers and Professionals. It has a 14-day plan with tick boxes, a study guide in ten chapters, a key numbers sheet, flip flashcards and a timed 50-question mock test with explanations. Styled like construction site signage in safety yellow and black.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131313);--ink:light-dark(#141414,#efefef);--mute:light-dark(#555,#aaa);--line:light-dark(#e2e2e2,#333);--soft:light-dark(#f6f5f0,#1d1d1d);--yel:#ffd200;--blk:#141414;--blue:light-dark(#0057b8,#5ea2ff);--green:light-dark(#00843d,#3ccf7d);--red:light-dark(#c8102e,#ff6b7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
+h3{font-size:22px;margin:22px 0 6px}
+p{margin:6px 0 10px}
+ul{margin:4px 0 10px;padding-left:20px}li{margin:3px 0}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+header{background:var(--yel);color:var(--blk)}
+header .wrap{padding-top:26px;padding-bottom:18px}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--blk) 0 14px,var(--yel) 14px 28px)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:12px;font-weight:600}
+.facts b{font:700 30px/1 "Barlow Condensed",sans-serif;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--blk)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;font:600 18px "Barlow Condensed",sans-serif;padding:12px 14px;min-height:44px;border-bottom:4px solid transparent}
+nav a.on{border-color:var(--yel);color:var(--yel)}
+nav a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main .wrap{padding-top:28px;padding-bottom:60px}
+.view{display:none}.view.on{display:block}
+button,select{font:600 16px Barlow,sans-serif;min-height:44px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:8px 16px;cursor:pointer}
+button.pri{background:var(--blk);color:var(--yel);border-color:var(--blk)}
+:root[data-theme=dark] button.pri{background:var(--yel);color:var(--blk);border-color:var(--yel)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) button.pri{background:var(--yel);color:var(--blk);border-color:var(--yel)}}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.muted{color:var(--mute)}
+.small{font-size:14px}
+/* plan */
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:16px}
+.day{border:2px solid var(--line);border-radius:10px;padding:14px;background:var(--bg)}
+.day.today{border-color:var(--blk);box-shadow:0 0 0 3px var(--yel)}
+:root[data-theme=dark] .day.today{border-color:var(--yel)}
+.day.done{background:var(--soft)}
+.day h3{margin:0 0 4px;font-size:21px}
+.day .n{font:700 15px Barlow,sans-serif;color:var(--mute)}
+.day ul{font-size:15px;padding-left:18px}
+.day label{display:flex;gap:8px;align-items:center;font-weight:600;min-height:44px;cursor:pointer}
+.day input{width:22px;height:22px;accent-color:var(--green)}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.stat{background:var(--soft);border-radius:10px;padding:14px}
+.stat b{font:700 34px/1 "Barlow Condensed",sans-serif;display:block}
+/* guide */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}
+.chips a{flex:none;text-decoration:none;color:var(--ink);border:2px solid var(--line);border-radius:20px;padding:8px 14px;font-weight:600;font-size:15px}
+.ch{border-top:6px solid var(--blk);padding-top:18px;margin-top:40px;max-width:820px}
+:root[data-theme=dark] .ch{border-color:var(--yel)}
+.ch .one{font-size:18px;font-weight:500}
+.key{background:var(--yel);color:var(--blk);border-radius:10px;padding:12px 16px;margin:14px 0}
+.key h4,.trap h4{margin:0 0 4px;font:700 19px "Barlow Condensed",sans-serif}
+.key ul{margin:0}
+.trap{border:2px solid var(--blue);border-radius:10px;padding:12px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Barlow Condensed",sans-serif;font-size:18px}
+td.num{font:700 20px "Barlow Condensed",sans-serif;white-space:nowrap}
+.scroll{overflow-x:auto}
+/* signs */
+.signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
+.sign{display:flex;gap:10px;align-items:center;font-size:15px}
+.sign svg{flex:none}
+/* cards */
+.fc{max-width:760px}
+.card{display:block;width:100%;min-height:260px;text-align:left;border:3px solid var(--blk);border-radius:14px;padding:26px;font:500 21px/1.4 Barlow,sans-serif;background:var(--bg);margin:14px 0;white-space:pre-line}
+:root[data-theme=dark] .card{border-color:var(--yel)}
+.card.back{background:var(--yel);color:var(--blk);border-color:var(--blk)}
+.card small{display:block;font:600 14px Barlow,sans-serif;color:inherit;opacity:.7;margin-bottom:12px}
+button.ok{border-color:var(--green);color:var(--green)}
+button.no{border-color:var(--red);color:var(--red)}
+/* quiz */
+.q{max-width:820px}
+.q .stem{font:600 21px/1.35 Barlow,sans-serif;margin:12px 0 14px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;font-weight:500;border-color:var(--line)}
+.opt.sel{border-color:var(--blk);background:var(--soft)}
+:root[data-theme=dark] .opt.sel{border-color:var(--yel)}
+.opt.right{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,transparent)}
+.opt.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.why{background:var(--soft);border-radius:10px;padding:12px 16px;margin:10px 0}
+.timer{font:700 26px "Barlow Condensed",sans-serif}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}
+.dots button{min-width:36px;min-height:36px;padding:0;font-size:13px;border-width:1px;border-color:var(--line)}
+.dots button.a{background:var(--soft);border-color:var(--ink)}
+.dots button.cur{outline:3px solid var(--yel)}
+.dots button.f{color:var(--red);border-color:var(--red)}
+.res{font:700 clamp(44px,8vw,72px)/1 "Barlow Condensed",sans-serif}
+.brk{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 60px;gap:6px 12px;align-items:center;max-width:720px;font-size:15px}
+@media(max-width:600px){table{font-size:14px}.card{font-size:19px;padding:20px}}
+@media(prefers-reduced-motion:no-preference){.card{transition:background .15s}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>CITB Managers and Professionals test</h1>
+<p style="font-size:18px;font-weight:500;margin-top:8px">Two-week revision kit: plan, study guide, key numbers, flashcards and timed mock tests.</p>
+<div class="facts"><span><b>50</b>questions</span><span><b>45 min</b>time allowed</span><span><b>45 / 50</b>to pass (90%)</span><span><b>~54 sec</b>per question</span></div>
+</div>
+<div class="stripe"></div>
+</header>
+<nav><div class="wrap" id="tabs">
+<a href="#plan">14-day plan</a><a href="#guide">Study guide</a><a href="#numbers">Key numbers</a><a href="#cards">Flashcards</a><a href="#test">Mock test</a>
+</div></nav>
+
+<main><div class="wrap">
+
+<!-- PLAN -->
+<section class="view" id="v-plan">
+<div class="stats" id="stats"></div>
+<h2 style="margin-top:28px">Your 14 days</h2>
+<p class="muted">About 60–90 minutes a day. Tick a day off when it's done; your ticks, flashcard progress and mock scores stay in this browser.</p>
+<div class="days" id="days"></div>
+<div class="trap" style="max-width:820px;margin-top:28px">
+<h4>How to use the kit each day</h4>
+<ul>
+<li><b>Read</b> the day's chapter in the study guide (25–35 min). Read the yellow boxes twice.</li>
+<li><b>Flashcards</b> for that chapter until every card is in the Got it pile (15–20 min). Then 5 minutes on the Again pile from earlier days.</li>
+<li><b>Topic quiz</b> of 10 questions on the chapter (10 min). Read every explanation, including the ones you got right.</li>
+<li>From day 12, sit full timed mocks. Aim for 48+ in practice so 45 is safe on the day.</li>
+</ul>
+</div>
+</section>
+
+<!-- GUIDE -->
+<section class="view" id="v-guide">
+<h2>Study guide</h2>
+<p class="muted" style="max-width:760px">Ten chapters that follow the five areas the test covers: legal and management, health and welfare, general safety, high-risk activities and environment. Each ends with the numbers to learn and the traps examiners like.</p>
+<div class="chips" id="chips"></div>
+
+<article class="ch" id="g-law">
+<h2>1. The law, duties and enforcement</h2>
+<p class="one">Health and safety law puts duties on everyone, from directors to workers. HSE enforces it with notices, fees and prosecution.</p>
+<h3>How the law is built</h3>
+<ul>
+<li><b>Acts</b> (statute) set broad duties. <b>Regulations</b> sit under an Act and set specific duties. Both are law.</li>
+<li><b>Approved Codes of Practice (ACoPs)</b> have special legal status: if you don't follow one, you must show you complied in another way that is just as good.</li>
+<li><b>HSE guidance</b> (for example HSG47, GS6) is advice. Following it is normally enough to comply.</li>
+<li>Levels of duty, strictest first: <b>absolute</b> ("must/shall"), <b>practicable</b> (if it's technically possible, do it), <b>so far as is reasonably practicable</b> (SFAIRP: weigh the risk against the cost, time and trouble; only stop when cost is grossly disproportionate to the risk).</li>
+<li><b>Criminal law</b> is about punishment (HSE, courts). <b>Civil law</b> is about compensation for injury (negligence, breach of duty of care).</li>
+</ul>
+<h3>Health and Safety at Work etc. Act 1974 (HASAWA)</h3>
+<ul>
+<li><b>Section 2</b>: employers must protect employees SFAIRP: safe plant and systems of work, safe handling and storage of substances, information, instruction, training and supervision, safe workplace, access and egress, adequate welfare. 5+ employees: written H&amp;S policy (statement of intent, organisation, arrangements).</li>
+<li><b>Section 3</b>: employers and the self-employed must not put others at risk (public, visitors, other contractors).</li>
+<li><b>Section 4</b>: people in control of premises must keep them safe for those who use them.</li>
+<li><b>Section 7</b>: employees must take reasonable care of themselves and others and co-operate with their employer.</li>
+<li><b>Section 8</b>: no one may intentionally or recklessly interfere with or misuse anything provided for safety.</li>
+<li><b>Section 9</b>: employers may not charge employees for anything required for safety (PPE included).</li>
+<li><b>Section 37</b>: directors and senior managers can be personally prosecuted where an offence happened with their consent, connivance or neglect.</li>
+</ul>
+<h3>Management of Health and Safety at Work Regulations 1999</h3>
+<ul>
+<li>Suitable and sufficient <b>risk assessments</b>; record the significant findings if you employ 5 or more.</li>
+<li>Apply the <b>principles of prevention</b> (avoid risks, combat at source, adapt work to the person, collective before individual protection).</li>
+<li>Appoint <b>competent</b> health and safety help; plan emergency procedures; provide health surveillance where needed.</li>
+<li>Specific assessments for <b>young persons</b> (under 18: inexperience, immaturity) and <b>new and expectant mothers</b>.</li>
+<li>Co-operate and co-ordinate where employers share a workplace.</li>
+</ul>
+<h3>Other duties managers must know</h3>
+<ul>
+<li><b>Employers' Liability (Compulsory Insurance) Act 1969</b>: at least £5 million cover; certificate displayed or made available electronically.</li>
+<li><b>Health and Safety Information for Employees Regulations 1989</b>: display the HSE "Health and safety law" poster or give each worker the leaflet.</li>
+<li><b>Health and Safety (Safety Signs and Signals) Regulations 1996</b>: signs where risks can't be controlled another way.</li>
+<li><b>Working Time Regulations 1998</b>: average 48-hour week (workers can opt out); young workers 8 hours a day, 40 a week.</li>
+<li><b>Building Safety Act 2022</b>: created the Building Safety Regulator (part of HSE) and a dutyholder regime under the Building Regulations. Higher-risk buildings are 18 m+ or 7+ storeys with at least 2 homes; they pass through regulator "gateways".</li>
+</ul>
+<div class="signs" aria-label="Safety sign types">
+<div class="sign"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="#fff" stroke="#c8102e" stroke-width="6"/><path d="M10 10 34 34" stroke="#c8102e" stroke-width="6"/></svg><span><b>Prohibition</b><br>red circle, bar: you must not</span></div>
+<div class="sign"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="#0057b8"/><circle cx="22" cy="14" r="4" fill="#fff"/><path d="M15 34v-10h14v10" fill="#fff"/></svg><span><b>Mandatory</b><br>blue circle: you must</span></div>
+<div class="sign"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M22 3 42 40H2z" fill="#ffd200" stroke="#141414" stroke-width="3"/><path d="M22 15v13" stroke="#141414" stroke-width="4"/><circle cx="22" cy="33" r="2.4" fill="#141414"/></svg><span><b>Warning</b><br>yellow triangle: danger</span></div>
+<div class="sign"><svg width="44" height="44" viewBox="0 0 44 44"><rect x="2" y="8" width="40" height="28" fill="#00843d"/><path d="M22 13v18M13 22h18" stroke="#fff" stroke-width="6"/></svg><span><b>Safe condition</b><br>green rectangle: first aid, escape</span></div>
+<div class="sign"><svg width="44" height="44" viewBox="0 0 44 44"><rect x="2" y="8" width="40" height="28" fill="#c8102e"/><rect x="17" y="12" width="10" height="20" rx="3" fill="#fff"/></svg><span><b>Fire equipment</b><br>red rectangle: extinguisher, alarm</span></div>
+</div>
+<h3>Enforcement</h3>
+<ul>
+<li>HSE inspectors may enter at any reasonable time (with police if obstructed), examine, take samples, photographs and measurements, take statements and seize or make safe articles.</li>
+<li><b>Improvement notice</b>: a breach must be put right within a set time, at least 21 days. An appeal to an employment tribunal (within 21 days) suspends the notice.</li>
+<li><b>Prohibition notice</b>: stops an activity with a risk of serious personal injury, usually immediately. An appeal does <b>not</b> suspend it.</li>
+<li><b>Fee for Intervention (FFI)</b>: HSE charges an hourly fee when an inspector finds a <b>material breach</b>.</li>
+<li><b>Prosecution</b>: unlimited fines and, for individuals, prison. Fines follow sentencing guidelines linked to turnover and harm.</li>
+<li><b>Corporate Manslaughter and Corporate Homicide Act 2007</b>: an organisation is guilty when the way senior management ran things was a gross breach of a duty of care that caused a death. Penalties: unlimited fine, remedial order and publicity order.</li>
+<li>Local authorities enforce in offices, shops and similar; HSE enforces construction sites. HSE also enforces general fire precautions on construction sites; the fire and rescue authority does so in occupied premises.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>Written policy and recorded risk assessment: 5+ employees</li><li>Improvement notice: at least 21 days; appeal within 21 days suspends it</li><li>Prohibition notice: appeal does not suspend</li><li>Employers' liability cover: £5 million minimum</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>"Reasonably practicable" is not "whatever is cheapest". Cost only wins when it's grossly out of proportion to the risk.</li><li>Employees can be prosecuted too (section 7 and 8).</li><li>PPE is never charged for, even if it's lost once. Section 9.</li></ul></div>
+</article>
+
+<article class="ch" id="g-cdm">
+<h2>2. CDM 2015 and running the project</h2>
+<p class="one">The Construction (Design and Management) Regulations 2015 say who plans, manages and co-ordinates safety on every construction project, domestic ones included.</p>
+<h3>Dutyholders</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Who</th><th>Main duties</th></tr></thead><tbody>
+<tr><td><b>Client</b></td><td>Make suitable arrangements and allow enough time and resources. Provide <b>pre-construction information</b>. Appoint PD and PC when there is more than one contractor. Make sure a construction phase plan exists and welfare is in place before work starts. Notify HSE (F10) when needed. Keep the H&amp;S file.</td></tr>
+<tr><td><b>Domestic client</b></td><td>Duties pass to the contractor (one contractor) or the principal contractor (more than one), or to the principal designer if agreed in writing.</td></tr>
+<tr><td><b>Principal designer (PD)</b></td><td>Plans, manages and co-ordinates the <b>pre-construction phase</b>. Helps the client gather pre-construction information. Prepares and updates the <b>health and safety file</b> and hands it to the client at the end (or to the PC if the PD's appointment ends first).</td></tr>
+<tr><td><b>Designer</b></td><td>Eliminate foreseeable risks by design; reduce or control those that remain; give information about remaining risks.</td></tr>
+<tr><td><b>Principal contractor (PC)</b></td><td>Plans, manages and co-ordinates the <b>construction phase</b>. Draws up the <b>construction phase plan</b> before work starts. Organises co-operation between contractors, provides <b>site inductions</b>, stops unauthorised access, makes sure welfare is provided, consults workers.</td></tr>
+<tr><td><b>Contractor</b></td><td>Plan, manage and monitor own work. Make sure workers have skills, knowledge, training and experience. Draw up the construction phase plan if they are the only contractor. Don't start until access is secured.</td></tr>
+<tr><td><b>Workers</b></td><td>Co-operate, report anything that endangers themselves or others, be consulted.</td></tr>
+</tbody></table></div>
+<h3>Notification (form F10)</h3>
+<ul>
+<li>The <b>client</b> must notify HSE before the construction phase if the work will last <b>more than 30 working days with more than 20 workers at the same time at any point</b>, or will exceed <b>500 person-days</b>.</li>
+<li>Display a copy of the notification on site.</li>
+</ul>
+<h3>Key documents</h3>
+<ul>
+<li><b>Pre-construction information</b>: what the client knows about the site and existing structure (asbestos surveys, services, ground conditions).</li>
+<li><b>Construction phase plan</b>: needed on every project. Sets out site rules and how significant risks will be managed. Written before the construction phase starts; kept up to date.</li>
+<li><b>Health and safety file</b>: only needed when there's more than one contractor. Holds information needed for future work, maintenance and demolition (as-built drawings, residual hazards, services).</li>
+</ul>
+<h3>Other CDM requirements</h3>
+<ul>
+<li><b>Welfare</b> (Schedule 2) from the very start of the construction phase.</li>
+<li>Safe places of work, stability of structures, demolition and dismantling (written plan), excavations, cofferdams, energy distribution, traffic routes, vehicles, fire, emergency procedures, lighting, weather protection.</li>
+<li><b>Temporary works</b> (falsework, propping, shoring, scaffolds, edge protection) are managed under BS 5975 with a <b>temporary works co-ordinator</b> who makes sure designs are checked and gives permission to load and to strike (remove).</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>Notify: more than 30 working days AND more than 20 workers at once, OR more than 500 person-days</li><li>Client notifies; PC writes the construction phase plan; PD prepares the H&amp;S file</li><li>PD and PC needed when more than one contractor</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>CDM applies to all construction work, notifiable or not, domestic or not.</li><li>A construction phase plan is needed even with a single contractor; the H&amp;S file is not.</li><li>The client can't hand its duty to notify to someone else to avoid it; others can do it on the client's behalf.</li></ul></div>
+</article>
+
+<article class="ch" id="g-risk">
+<h2>3. Risk assessment, safe systems and reporting</h2>
+<p class="one">Assess the work, plan it safely, check it is being done that way, and learn from what goes wrong.</p>
+<h3>Hazard and risk</h3>
+<ul>
+<li><b>Hazard</b>: anything with the potential to cause harm (a hole, a chemical, noise).</li>
+<li><b>Risk</b>: the likelihood that harm happens, combined with how severe it would be.</li>
+<li>HSE's <b>five steps</b>: identify the hazards; decide who might be harmed and how; evaluate the risks and decide on precautions; record significant findings and put them in place; review and update.</li>
+<li>Review when the work, people, equipment or site change, after an accident or near miss, and periodically.</li>
+</ul>
+<h3>Hierarchy of control (ERIC-PD)</h3>
+<ol style="margin:4px 0 10px;padding-left:20px"><li><b>Eliminate</b> the hazard (design it out)</li><li><b>Reduce / substitute</b> (less hazardous material or method)</li><li><b>Isolate</b> (barriers, enclosures, segregation)</li><li><b>Control</b> (engineering controls, safe systems, permits)</li><li><b>PPE</b> (last resort)</li><li><b>Discipline</b> (supervision, training, enforcing rules)</li></ol>
+<h3>Method statements and permits</h3>
+<ul>
+<li>A <b>method statement</b> (safe system of work) turns the risk assessment into a step-by-step sequence: plant, people, competence, controls, emergency arrangements. Brief it to the workers who'll do the job and get them to sign.</li>
+<li>A <b>permit to work</b> is a formal written control for high-risk work: hot works, confined spaces, electrical isolation, breaking into live services, work on roofs, permit to dig, permit to load/strike temporary works. It sets the time, place, precautions and handback.</li>
+<li><b>Lock-out / tag-out</b> keeps isolated energy sources isolated.</li>
+</ul>
+<h3>Monitoring</h3>
+<ul>
+<li><b>Active</b> (proactive) monitoring checks before things go wrong: inspections, audits, observations, toolbox talk records. These are <b>leading indicators</b>.</li>
+<li><b>Reactive</b> monitoring looks at what went wrong: accidents, ill health, near misses, damage. These are <b>lagging indicators</b>.</li>
+<li><b>Accident frequency rate (AFR)</b> = number of reportable accidents × 100,000 ÷ total hours worked.</li>
+</ul>
+<h3>Accidents, near misses and RIDDOR 2013</h3>
+<ul>
+<li>A <b>near miss</b> is an event that could have caused harm but didn't. Encourage reporting: it's free learning.</li>
+<li>Every injury goes in the <b>accident book</b> (data-protected). Keep records at least <b>3 years</b>.</li>
+<li><b>Reportable to HSE</b> by the "responsible person" (employer, or whoever controls the site):
+<ul>
+<li><b>Deaths</b> and <b>specified injuries</b>: report without delay; a full report within <b>10 days</b>. Specified injuries: fractures (not fingers, thumbs or toes), amputations, permanent loss or reduction of sight, crush injuries to head or torso causing brain or internal organ damage, serious burns (over 10% of body, or damaging eyes, breathing or vital organs), scalpings needing hospital treatment, loss of consciousness from head injury or asphyxia, and enclosed-space injuries causing hypothermia or heat illness or needing resuscitation or a 24-hour hospital stay.</li>
+<li><b>Over-7-day</b> incapacitation (not counting the day of the accident): report within <b>15 days</b>.</li>
+<li><b>Over-3-day</b> incapacitation: <b>record</b> only, not report.</li>
+<li><b>Occupational diseases</b> diagnosed by a doctor: HAVS, carpal tunnel syndrome, occupational dermatitis, occupational asthma, tendonitis, severe cramp of hand or forearm, occupational cancers, diseases from biological agents.</li>
+<li><b>Dangerous occurrences</b>: e.g. collapse or failure of lifting equipment, collapse of scaffold over 5 m high, unintended collapse of a structure under construction, contact with overhead power lines, electrical short circuit causing fire or explosion.</li>
+<li>Members of the public <b>taken from site to hospital</b> for treatment.</li>
+</ul></li>
+</ul>
+<h3>Investigating</h3>
+<ul>
+<li>Make the area safe and give first aid; preserve the scene; gather evidence (photos, statements, documents); find <b>immediate</b>, <b>underlying</b> and <b>root</b> causes; act on findings and share the lessons. Aim at prevention, not blame.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>Specified injury or death: without delay, report within 10 days</li><li>Over-7-day: within 15 days. Over-3-day: record only</li><li>Accident records: at least 3 years</li><li>AFR = accidents × 100,000 ÷ hours worked</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>Broken finger, thumb or toe is <b>not</b> a specified injury (but may become over-7-day).</li><li>PPE is the last line of defence, never the first answer.</li><li>A method statement no one has been briefed on is worthless: the "best" answer usually involves briefing workers.</li></ul></div>
+</article>
+
+<article class="ch" id="g-lead">
+<h2>4. Leadership, competence and communication</h2>
+<p class="one">Many questions are scenarios: "what should you do?". The best answer is usually to stop the danger, talk to the people involved and fix the cause.</p>
+<h3>Leading safely</h3>
+<ul>
+<li>Lead by example: follow every rule yourself, wear the PPE, walk the site.</li>
+<li><b>Intervene</b> straight away when you see unsafe work: stop it safely, explain why, agree the safe way, follow up. Praise safe behaviour in public.</li>
+<li>Find out <b>why</b> people take shortcuts (time pressure, wrong kit, poor planning, uncomfortable PPE) and fix the cause rather than only blaming.</li>
+<li>Build a culture where anyone can stop unsafe work and report near misses without fear.</li>
+<li>Plan work properly: programme pressure is a common root cause of accidents.</li>
+</ul>
+<h3>Communication</h3>
+<ul>
+<li><b>Site induction</b> (PC duty) for everyone before they start: site rules, hazards, emergency arrangements, first aid, welfare, reporting, traffic routes, permits.</li>
+<li><b>Toolbox talks</b>: short (10–15 min), on the actual work, two-way, at the workplace, attendance recorded.</li>
+<li><b>Briefings</b> on method statements and permits; daily activity briefings.</li>
+<li>Check understanding when workers have limited English: interpreters, pictures, demonstrations.</li>
+</ul>
+<h3>Consultation</h3>
+<ul>
+<li>Union workplaces: <b>Safety Representatives and Safety Committees Regulations 1977</b>. Two or more safety reps can ask in writing for a safety committee; it must be set up within <b>3 months</b>.</li>
+<li>Non-union: <b>Health and Safety (Consultation with Employees) Regulations 1996</b>, directly or through elected representatives of employee safety.</li>
+<li>CDM also requires the PC to consult and engage with workers.</li>
+</ul>
+<h3>Competence and training</h3>
+<ul>
+<li>Competence = skills, knowledge, training and experience (plus behaviour).</li>
+<li>Cards and schemes: CSCS (site skills), CPCS / NPORS (plant), CISRS (scaffolding), IPAF (MEWPs), PASMA (mobile towers), SSSTS (supervisors), SMSTS (managers).</li>
+<li>Training is needed at induction, when risks or equipment change, and as refreshers. Keep records.</li>
+<li>Extra supervision for young, new or inexperienced workers.</li>
+</ul>
+<div class="trap"><h4>How to pick the right answer in scenario questions</h4><ul><li>Best: deal with the danger now, safely, and involve the people concerned.</li><li>Good: follow the procedure, then report and review.</li><li>Wrong: ignore it, wait until later, leave it to someone else, or act aggressively and blame.</li><li>If two answers look right, choose the one that fixes the cause as well as the symptom.</li></ul></div>
+</article>
+
+<article class="ch" id="g-health">
+<h2>5. Health and welfare</h2>
+<p class="one">Construction kills far more people through ill health than through accidents. Welfare and occupational health are a manager's duty.</p>
+<h3>Welfare (CDM Schedule 2) from day one</h3>
+<ul>
+<li><b>Toilets</b>: adequate, lit, ventilated, kept clean; separate or lockable for men and women.</li>
+<li><b>Washing</b>: hot and cold (or warm) running water, soap, towels or dryers, big enough to wash face, hands and forearms; showers where the work is dirty or hazardous.</li>
+<li><b>Drinking water</b>, marked, with cups unless it's a drinking fountain.</li>
+<li><b>Changing rooms and lockers</b>; somewhere to <b>dry clothes</b>.</li>
+<li><b>Rest facilities</b> with tables, seats with backs, heating, and a way to boil water and heat food.</li>
+<li>Toilets guide (Workplace Regulations ACoP): 1–5 people 1; 6–25: 2; 26–50: 3; 51–75: 4; 76–100: 5.</li>
+</ul>
+<h3>First aid (Health and Safety (First-Aid) Regulations 1981)</h3>
+<ul>
+<li>Base provision on a first-aid needs assessment. HSE suggests for higher-hazard work like construction: under 5 workers, at least an <b>appointed person</b>; 5–50, at least one <b>first aider</b> (EFAW or FAW); over 50, at least one <b>FAW</b> first aider for every 50 people.</li>
+<li>FAW is a 3-day course and EFAW 1 day; certificates last <b>3 years</b>.</li>
+<li>Tell workers where first aid is and who the first aiders are (signs: green with white cross).</li>
+</ul>
+<h3>Occupational health</h3>
+<ul>
+<li><b>Health surveillance</b> is required where risk remains after controls: noise above the upper action value, vibration above the action value, respiratory sensitisers and asthma risks, skin hazards (dermatitis), lead, asbestos, ionising radiation.</li>
+<li><b>Skin</b>: wet cement is alkaline and causes burns and dermatitis. Avoid contact, protect (gloves, long sleeves), check skin regularly.</li>
+<li><b>Leptospirosis (Weil's disease)</b>: from rat urine in water and wet ground. Cover cuts, wash hands before eating, control rats; flu-like symptoms: tell the GP you work in construction.</li>
+<li><b>Sun</b>: UV causes skin cancer. Cover up, sunscreen, shade, water.</li>
+<li><b>Heat and cold stress</b>, <b>tetanus</b>, <b>legionella</b> (water systems), <b>lead</b> (Control of Lead at Work Regulations: blood monitoring).</li>
+</ul>
+<h3>Mental health, fatigue, drugs and alcohol</h3>
+<ul>
+<li>Construction has a high suicide rate. Watch for changes in behaviour, talk privately, signpost help (occupational health, employee assistance, the Lighthouse Construction Industry Charity, Samaritans 116 123).</li>
+<li>HSE <b>Management Standards</b> for work-related stress cover six areas: <b>demands, control, support, relationships, role, change</b>.</li>
+<li>Fatigue from long hours and travel raises accident risk: manage shift lengths and driving.</li>
+<li>Drugs and alcohol: have a clear policy (including testing and support). If someone seems impaired, remove them from safety-critical work at once, safely and privately. Prescribed medicines can also impair.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>First aid certificates: 3 years</li><li>Over 50 workers: 1 FAW first aider per 50</li><li>Stress: demands, control, support, relationships, role, change</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>Welfare isn't optional on short jobs: it's required from the start of the construction phase.</li><li>Barrier creams aren't a substitute for gloves.</li></ul></div>
+</article>
+
+<article class="ch" id="g-subs">
+<h2>6. Hazardous substances, dust and asbestos</h2>
+<p class="one">COSHH, silica dust and asbestos cause most construction ill-health deaths. Control at source; RPE comes last.</p>
+<h3>COSHH 2002</h3>
+<ul>
+<li>Covers chemicals, fumes, dusts, vapours, mists, gases and biological agents. (Asbestos, lead and radiation have their own regulations.)</li>
+<li>Steps: assess (use the <b>safety data sheet</b>), prevent or control exposure, make sure controls are used and maintained, monitor exposure, health surveillance, plan for emergencies, inform, instruct and train.</li>
+<li>Order of control: eliminate, substitute (e.g. water-based paint), enclose, <b>local exhaust ventilation (LEV)</b>, general ventilation, reduce time and people, RPE/PPE.</li>
+<li><b>Workplace exposure limits (WELs)</b> are listed in HSE's EH40, usually as an 8-hour time-weighted average.</li>
+<li>LEV: <b>thorough examination and test at least every 14 months</b>.</li>
+<li>Health records kept for <b>40 years</b>.</li>
+</ul>
+<h3>Dust and silica</h3>
+<ul>
+<li><b>Respirable crystalline silica (RCS)</b> from cutting concrete, brick, block and stone causes silicosis, COPD and lung cancer. WEL: <b>0.1 mg/m³</b> (8-hour TWA).</li>
+<li>Controls: choose a method that makes less dust (e.g. block splitter, ordering materials to size), <b>water suppression</b>, <b>on-tool extraction</b> (M or H class), then RPE.</li>
+<li>Wood dust (hardwood) causes nasal cancer and asthma; MDF and isocyanates are sensitisers.</li>
+</ul>
+<h3>Respiratory protective equipment (RPE)</h3>
+<ul>
+<li>Assigned protection factor (APF): FFP2 = 10, <b>FFP3 = 20</b>. Powered hoods are useful for bearded workers.</li>
+<li>Tight-fitting RPE needs a <b>face-fit test</b> and the wearer must be <b>clean-shaven</b> where the seal sits.</li>
+</ul>
+<h3>Asbestos (Control of Asbestos Regulations 2012)</h3>
+<ul>
+<li>Any building built or refurbished <b>before 2000</b> may contain asbestos (fully banned in the UK in 1999). Asbestos-related disease kills around 5,000 people a year in Great Britain (HSE estimate): mesothelioma, asbestos-related lung cancer, asbestosis, diffuse pleural thickening.</li>
+<li><b>Duty to manage</b> in non-domestic premises: find it, assess it, keep a register and plan.</li>
+<li>Surveys: a <b>management survey</b> for normal occupation; a <b>refurbishment and demolition survey</b> before any refurbishment or demolition (intrusive, area vacated).</li>
+<li>Types of work: <b>licensed</b> (most sprayed coatings, lagging, asbestos insulating board) needs an HSE licence and <b>14 days' notice</b> to the enforcing authority; <b>notifiable non-licensed work (NNLW)</b> needs notification before work, medical examinations every 3 years and records; <b>non-licensed</b> low-risk work still needs a risk assessment and trained workers.</li>
+<li><b>Control limit: 0.1 fibres/cm³</b> over 4 hours.</li>
+<li>Asbestos awareness training for anyone who could disturb it (refreshed regularly, usually yearly).</li>
+<li>If you suspect asbestos: <b>stop work</b>, keep people out, don't disturb it further, tell the supervisor and get it sampled.</li>
+<li>Waste: hazardous waste, double-bagged (red inner bag with asbestos warning, clear outer), to a licensed site with consignment notes.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>LEV test: every 14 months</li><li>RCS WEL: 0.1 mg/m³</li><li>Asbestos control limit: 0.1 f/cm³; licensed work: 14 days' notice</li><li>FFP3 APF 20; FFP2 APF 10</li><li>Pre-2000 building: assume asbestos may be present</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>A disposable dust mask (nuisance mask) is not RPE.</li><li>Damping down or extraction comes before masks.</li><li>A management survey isn't enough before refurbishment.</li></ul></div>
+</article>
+
+<article class="ch" id="g-body">
+<h2>7. Manual handling, noise, vibration and PPE</h2>
+<p class="one">Musculoskeletal disorders, hearing loss and HAVS are the everyday harms of site work. Each has regulations with numbers you must know.</p>
+<h3>Manual Handling Operations Regulations 1992</h3>
+<ul>
+<li>Order: <b>avoid</b> hazardous manual handling (mechanise, use lifting aids, design it out); <b>assess</b> what can't be avoided; <b>reduce</b> the risk.</li>
+<li>Assess with <b>TILE(O)</b>: Task, Individual, Load, Environment, Other factors (e.g. PPE).</li>
+<li>No legal weight limit. Order lighter units (25 kg cement bags, lightweight blocks), use hoists, trolleys, vacuum lifters.</li>
+</ul>
+<h3>Control of Noise at Work Regulations 2005</h3>
+<ul>
+<li><b>Lower exposure action value: 80 dB(A)</b> daily or 135 dB(C) peak: assess, give information and training, provide hearing protection on request.</li>
+<li><b>Upper exposure action value: 85 dB(A)</b> or 137 dB(C): reduce noise with a programme of controls, <b>hearing protection zones</b>, hearing protection compulsory, <b>health surveillance</b>.</li>
+<li><b>Exposure limit value: 87 dB(A)</b> or 140 dB(C), taking hearing protection into account; must never be exceeded.</li>
+<li>Every <b>3 dB</b> increase doubles the noise energy (so halves the safe time).</li>
+<li>Quick check: if you have to raise your voice to talk to someone 2 m away, noise is probably around 85 dB(A) or more.</li>
+<li>Noise-induced hearing loss and tinnitus are permanent.</li>
+</ul>
+<h3>Control of Vibration at Work Regulations 2005</h3>
+<ul>
+<li><b>Hand-arm vibration (HAV)</b>: exposure action value <b>2.5 m/s² A(8)</b>; exposure limit value <b>5 m/s² A(8)</b>. Points system: 100 points = EAV, 400 points = ELV.</li>
+<li><b>Whole-body vibration</b>: EAV 0.5 m/s², ELV 1.15 m/s².</li>
+<li>HAVS (vibration white finger, numbness, loss of grip) and carpal tunnel syndrome. Controls: different method (e.g. remote breakers, cast-in fixings), low-vibration tools, maintenance, limit trigger time, keep hands warm, health surveillance.</li>
+</ul>
+<h3>Personal Protective Equipment at Work Regulations 1992</h3>
+<ul>
+<li>PPE is the <b>last resort</b>; it must be suitable, fit the wearer, be compatible with other PPE, be maintained and stored, come with training, and be <b>free</b>.</li>
+<li>Since 2022 the duty covers limb (b) workers (casual workers) as well as employees.</li>
+<li>Typical site minimum: safety helmet, high-visibility clothing, safety boots, eye protection and gloves suited to the task.</li>
+<li>Workers must use PPE properly and report loss or damage.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>Noise: 80 / 85 / 87 dB(A); peaks 135 / 137 / 140 dB(C)</li><li>HAV: 2.5 action, 5 limit (m/s² A(8)); WBV: 0.5 and 1.15</li><li>+3 dB = double the noise energy</li><li>Manual handling: avoid, assess, reduce; TILE</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>The noise exposure limit (87) counts the hearing protection; the action values don't.</li><li>"Lift with your legs" training alone isn't the best answer: avoiding the lift is.</li></ul></div>
+</article>
+
+<article class="ch" id="g-fire">
+<h2>8. Fire, electricity, services and work equipment</h2>
+<p class="one">Fire and electricity can kill several people at once; buried and overhead services catch out managers who don't plan.</p>
+<h3>Fire</h3>
+<ul>
+<li><b>Fire triangle</b>: heat, fuel and oxygen. Remove one and the fire goes out.</li>
+<li>Site fire plan: fire risk assessment, means of escape, alarms, extinguishers at fire points, emergency lighting, drills, good housekeeping, waste removed often, no burning of waste on site.</li>
+<li>Regulatory Reform (Fire Safety) Order 2005 (occupied premises); HSE's guide HSG168 and the Joint Code of Practice for fire prevention on construction sites.</li>
+<li><b>Hot works</b>: avoid if you can (e.g. cold cutting); otherwise a <b>hot works permit</b>, combustibles cleared, extinguisher at hand, a <b>fire watch for at least 60 minutes after work stops</b> (many insurers ask for longer), with later checks.</li>
+<li><b>LPG</b> is heavier than air and collects in low places: store cylinders outside, upright, in a secure ventilated cage away from drains, excavations and basements. Close valves; flashback arrestors on oxy-fuel equipment.</li>
+</ul>
+<div class="scroll"><table><thead><tr><th>Extinguisher</th><th>Colour band</th><th>Use on</th><th>Never on</th></tr></thead><tbody>
+<tr><td>Water</td><td>Red</td><td>Class A: wood, paper, textiles</td><td>Electrical, flammable liquids</td></tr>
+<tr><td>Foam</td><td>Cream</td><td>A and B: flammable liquids</td><td>Electrical (unless rated), cooking oil</td></tr>
+<tr><td>CO₂</td><td>Black</td><td>Electrical, B</td><td>Confined spaces (suffocation)</td></tr>
+<tr><td>Dry powder</td><td>Blue</td><td>A, B, C (gases), electrical</td><td>Indoors where visibility matters</td></tr>
+<tr><td>Wet chemical</td><td>Yellow</td><td>Class F: cooking oils and fats</td><td>Electrical</td></tr>
+</tbody></table></div>
+<h3>Electricity (Electricity at Work Regulations 1989)</h3>
+<ul>
+<li>Use the lowest voltage: battery tools best, then <b>110 V centre-tapped to earth</b> (max <b>55 V</b> to earth) with yellow plugs and cables. 230 V is blue, 400 V is red.</li>
+<li>Use <b>RCDs</b> where 230 V is unavoidable; test them. Inspect leads and tools before use; formal portable appliance inspection and testing.</li>
+<li>Work on live systems only when unavoidable; otherwise isolate, lock off, prove dead, permit.</li>
+</ul>
+<h3>Overhead power lines (HSE GS6)</h3>
+<ul>
+<li>Contact the network operator first: divert or switch off where possible.</li>
+<li>Otherwise ground-level <b>barriers</b> to keep plant out of the danger zone (typically at least 6 m horizontally from the nearest wire, more for higher voltages), <b>goalposts</b> with a crossbar where plant must pass underneath, warning signs and supervised crossings.</li>
+<li>If plant touches a line: stay in the cab if safe; if you must leave, jump clear without touching the machine and ground at the same time; keep people away.</li>
+</ul>
+<h3>Underground services (HSE HSG47)</h3>
+<ul>
+<li><b>Plan</b>: get service drawings. <b>Locate</b>: a trained person scans with a <b>cable avoidance tool (CAT) and signal generator (Genny)</b>; mark the ground. <b>Dig safely</b>: hand-dig trial holes, don't use powered tools or machines close to the marked line (HSG47 advises within 0.5 m).</li>
+<li>Usual colours: electricity black or red; gas yellow; water blue; telecoms grey or white. But never rely on colour or depth.</li>
+<li>Permit to dig on most sites. Treat all cables as live.</li>
+<li>Smell gas: clear the area, no ignition sources, call the National Gas Emergency Service on <b>0800 111 999</b>.</li>
+</ul>
+<h3>Work equipment (PUWER 1998)</h3>
+<ul>
+<li>Equipment must be suitable, maintained, inspected where conditions cause deterioration, guarded, have stop controls, and be used only by trained people.</li>
+<li><b>Abrasive wheels</b> and cut-off saws: only trained people change wheels; check speed rating; guards in place.</li>
+<li>Cartridge tools, chainsaws and other high-risk tools need specific training.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>110 V CTE: 55 V to earth</li><li>Fire watch: at least 60 minutes after hot work</li><li>Extinguishers: water red, foam cream, CO₂ black, powder blue, wet chemical yellow</li><li>Gas emergency: 0800 111 999</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>A CAT scan doesn't find everything (plastic pipes, unpowered cables): still hand-dig.</li><li>Never use water on electrical fires.</li></ul></div>
+</article>
+
+<article class="ch" id="g-high">
+<h2>9. High-risk work</h2>
+<p class="one">Falls from height are the biggest killer in construction. Excavations, confined spaces, lifting, vehicles and demolition complete the list.</p>
+<h3>Work at Height Regulations 2005</h3>
+<ul>
+<li>Work at height = anywhere a person could fall and be injured, including below ground (no minimum height).</li>
+<li><b>Hierarchy</b>: <b>avoid</b> working at height; <b>prevent</b> falls (existing safe place, then collective protection such as guardrails and scaffolds, then personal such as work restraint); <b>mitigate</b> distance and consequence of a fall (nets, airbags, then fall arrest harness).</li>
+<li>Collective before personal protection. Plan rescue for any harness or net use: <b>suspension trauma</b> means a fallen worker must be rescued fast.</li>
+<li>Guardrails: top rail at least <b>950 mm</b> high; gap between rails no more than <b>470 mm</b>; toe boards (commonly 150 mm) and brick guards where materials could fall.</li>
+<li><b>Scaffold</b>: erected, altered and dismantled by competent scaffolders (CISRS) to TG20 or a design; inspected <b>before first use, after anything that may affect stability (e.g. high winds, alteration), and at least every 7 days</b>. Written report by the end of the shift, copy within 24 hours; kept on site until work is complete then 3 months. Tag systems show status.</li>
+<li><b>Ladders</b>: for short-duration (around 30 min max), light work only. Angle 1 in 4 (75°), extend 1 m above the landing, secured, three points of contact. Stepladders: don't stand on the top two steps (three on swing-back).</li>
+<li><b>Mobile towers</b>: PASMA-trained users, outriggers, brakes on, no one on it when moved.</li>
+<li><b>MEWPs</b>: IPAF-trained operators, ground conditions checked, harness with short <b>restraint</b> lanyard in boom-type machines, a rescue plan and trained ground person.</li>
+<li><b>Fragile surfaces</b> (roof lights, cement sheets): never walk on them; cover, guard or use staging and crawling boards; signs.</li>
+<li>Falling objects: exclusion zones, toe boards, netting, tool lanyards, never throw materials down (use chutes).</li>
+</ul>
+<h3>Excavations</h3>
+<ul>
+<li>Even shallow trenches collapse; a cubic metre of soil weighs over a tonne. Support (trench boxes, shoring) or batter back sides.</li>
+<li>Inspect at the <b>start of every shift</b>, after any event affecting stability, and after any fall of rock or earth. Write a report within 24 hours (start-of-shift reports needed only once in 7 days).</li>
+<li>Barriers to stop people falling in; <b>stop blocks</b> for tipping vehicles; spoil and materials kept back from the edge; safe ladder access; check for gas and services.</li>
+</ul>
+<h3>Confined spaces (Confined Spaces Regulations 1997)</h3>
+<ul>
+<li>An enclosed space with a <b>specified risk</b>: lack of oxygen, toxic gas, fire or explosion, drowning, free-flowing solids, heat. Examples: sewers, manholes, tanks, chambers, some excavations.</li>
+<li><b>Avoid entry</b> if possible; otherwise a safe system of work (permit, trained team, gas monitoring, ventilation, communications) and <b>emergency rescue arrangements</b> in place before entry.</li>
+<li>Normal air is about 20.9% oxygen. Never try to rescue without training and breathing apparatus: would-be rescuers are often the second casualty.</li>
+</ul>
+<h3>Lifting (LOLER 1998 and BS 7121)</h3>
+<ul>
+<li>Every lift planned by a competent person, supervised and carried out safely. The <b>appointed person</b> plans the lift and writes the lift plan; crane supervisor, operator and slinger/signaller carry it out.</li>
+<li><b>Thorough examination</b>: lifting accessories and equipment for lifting people at least every <b>6 months</b>; other lifting equipment every <b>12 months</b>; or per an examination scheme; also after installation and after exceptional events. Defects of serious danger are reported to the enforcing authority.</li>
+<li>Mark safe working load; check wind limits; never lift over people.</li>
+</ul>
+<h3>Site transport</h3>
+<ul>
+<li>Being struck by vehicles is a major cause of death. <b>Segregate</b> people and vehicles: separate routes and gates, barriers, crossing points.</li>
+<li>Reduce reversing (one-way systems, turning circles); where reversing is needed, use trained <b>vehicle marshals (banksmen)</b>, cameras and sensors.</li>
+<li>Trained, competent plant operators (CPCS, NPORS); seatbelts where there is roll-over protection; daily checks; no passengers unless a seat is fitted.</li>
+</ul>
+<h3>Demolition and highway works</h3>
+<ul>
+<li>Demolition needs a <b>written plan</b> before it starts (CDM), a refurbishment and demolition asbestos survey, isolation of services, exclusion zones and a competent contractor (BS 6187).</li>
+<li>Highway and street works: New Roads and Street Works Act 1991, the Safety at Street Works and Road Works code ("Red Book") and Chapter 8 for traffic management. Signs, cones, lighting, safety zones and protection for pedestrians including disabled people.</li>
+</ul>
+<div class="key"><h4>Learn these</h4><ul><li>Guardrail 950 mm min; gap 470 mm max</li><li>Scaffold: first use, after events, every 7 days</li><li>Excavation: start of every shift</li><li>Ladder 1 in 4 (75°), 1 m above landing</li><li>LOLER: 6 months (accessories, people), 12 months (other)</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>A harness is the last choice, not the first: guardrails first.</li><li>"Rescue by the fire brigade" is not a rescue plan.</li><li>Don't go into a confined space to help a collapsed worker: raise the alarm and start the rescue plan.</li></ul></div>
+</article>
+
+<article class="ch" id="g-env">
+<h2>10. Environment</h2>
+<p class="one">Pollution, waste and wildlife law carries unlimited fines. Plan it in, keep records and stop work when you find something unexpected.</p>
+<h3>Waste</h3>
+<ul>
+<li><b>Waste hierarchy</b>: prevent, re-use, recycle, other recovery (e.g. energy), dispose (last).</li>
+<li><b>Duty of care</b> (Environmental Protection Act 1990): store waste safely, use <b>registered waste carriers</b> and permitted sites, describe it properly. Keep <b>waste transfer notes for 2 years</b>; <b>hazardous waste consignment notes for 3 years</b>.</li>
+<li>Segregate waste on site; cover skips; never burn waste. Site waste management plans aren't a legal requirement in England any more, but are good practice.</li>
+<li>Hazardous waste: asbestos, oils, solvents, some paints, contaminated soil, fluorescent tubes.</li>
+</ul>
+<h3>Water and land pollution</h3>
+<ul>
+<li><b>Surface water drains</b> run straight to rivers; <b>foul drains</b> go to sewage works. Know which is which (often marked blue for surface and red for foul).</li>
+<li>Fuel and oil stored in <b>bunds of 110%</b> of the largest container's capacity, on drip trays, locked when not in use.</li>
+<li>Refuel at least <b>10 m from watercourses and drains</b> and <b>50 m from boreholes and wells</b>.</li>
+<li><b>Spill kits</b> by fuel stores and plant. Spill: stop the source, contain it, clean up, report. Report serious pollution to the Environment Agency incident hotline <b>0800 80 70 60</b> (England).</li>
+<li>Concrete and cement washout is highly alkaline: wash out only in a designated, lined area.</li>
+<li>Silty water from pumping needs settlement and a permit or consent before discharge.</li>
+</ul>
+<h3>Nuisance: noise, dust, light</h3>
+<ul>
+<li>Control of Pollution Act 1974: <b>section 60</b> lets the local authority impose conditions on noisy work; <b>section 61</b> is <b>prior consent</b> the contractor applies for before starting.</li>
+<li>Dust: damping down, wheel washes, road sweeping, sheeted lorries, covered stockpiles.</li>
+<li>Agreed working hours, quieter plant, acoustic screens, switching off engines, careful lighting angles. Considerate Constructors Scheme for neighbours.</li>
+</ul>
+<h3>Ecology and heritage</h3>
+<ul>
+<li><b>Nesting birds</b> (Wildlife and Countryside Act 1981): an offence to damage or destroy an active nest. Main season roughly March to August; check before clearing vegetation.</li>
+<li><b>Bats</b>: all species and their roosts are protected, even when empty. Stop work, call an ecologist; a Natural England licence may be needed.</li>
+<li>Also protected: great crested newts, badgers and their setts, dormice, water voles, reptiles.</li>
+<li><b>Invasive plants</b>: Japanese knotweed (spreads from tiny fragments; controlled waste; licensed disposal), giant hogweed (sap burns skin in sunlight), Himalayan balsam. It's an offence to cause them to spread in the wild.</li>
+<li><b>Trees</b>: check for <b>Tree Preservation Orders</b> and conservation areas before work; protect root areas.</li>
+<li><b>Archaeology</b> or unexpected finds (including human remains): stop, protect, report.</li>
+</ul>
+<h3>Regulators</h3>
+<ul><li>Environment Agency (England), Natural Resources Wales, SEPA (Scotland), NIEA (Northern Ireland); local authorities for nuisance and trees.</li></ul>
+<div class="key"><h4>Learn these</h4><ul><li>Bunds: 110%</li><li>Waste transfer notes 2 years; hazardous consignment notes 3 years</li><li>Refuel 10 m from water, 50 m from boreholes</li><li>Section 61 = prior consent for noise</li></ul></div>
+<div class="trap"><h4>Exam traps</h4><ul><li>Never hose a spill into a drain.</li><li>Finding a bat or nest: stop and get specialist advice; don't move it yourself.</li></ul></div>
+</article>
+
+<div class="trap" style="max-width:820px;margin-top:40px"><h4>On the day</h4><ul>
+<li>Book with CITB at a test centre or online (remote invigilated). Bring the ID they ask for.</li>
+<li>Read every word: "which is NOT", "first", "best", "most". Some questions ask for two answers.</li>
+<li>You get about 54 seconds a question. Flag hard ones and come back.</li>
+<li>Pick the answer that reflects the law and puts safety first, not the one that saves time.</li>
+</ul></div>
+</section>
+
+<!-- NUMBERS -->
+<section class="view" id="v-numbers">
+<h2>Key numbers</h2>
+<p class="muted">Read this sheet every day from day 8. Cover the right column and test yourself.</p>
+<div class="scroll"><table id="numtab"><thead><tr><th>Number</th><th>What it means</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- CARDS -->
+<section class="view" id="v-cards">
+<div class="fc">
+<h2>Flashcards</h2>
+<div class="row">
+<select id="fcTopic" aria-label="Topic"></select>
+<select id="fcMode" aria-label="Which cards"><option value="all">All cards</option><option value="again">Again pile only</option><option value="new">Not yet seen</option></select>
+<button id="fcShuf">Shuffle</button>
+</div>
+<p class="muted small" id="fcCount" style="margin-top:12px"></p>
+<button class="card" id="fcCard" aria-live="polite"></button>
+<div class="row">
+<button id="fcPrev" aria-label="Previous card">Back</button>
+<button class="no" id="fcAgain">Again</button>
+<button class="ok" id="fcGot">Got it</button>
+<button id="fcNext" aria-label="Next card">Skip</button>
+</div>
+<p class="muted small">Tap the card or press Space to flip. Arrow keys move. Got it / Again are saved in this browser.</p>
+<div style="margin-top:20px" id="fcProg"></div>
+<button id="fcReset" style="margin-top:12px">Reset flashcard progress</button>
+</div>
+</section>
+
+<!-- TEST -->
+<section class="view" id="v-test">
+<div id="tStart" class="q">
+<h2>Mock test</h2>
+<p>The full mock draws 50 questions from a bank of 100, written to match the style of the real test. 45 minutes on the clock, 45 correct to pass. Answers are shown at the end.</p>
+<div class="row"><button class="pri" id="tFull">Start full mock (50 Q, 45 min)</button></div>
+<h3>Topic quiz</h3>
+<p>10 questions on one chapter, with the answer shown straight after each one.</p>
+<div class="row"><select id="tTopic" aria-label="Quiz topic"></select><button id="tQuiz">Start topic quiz</button></div>
+<h3>Your scores</h3>
+<div id="tHist" class="muted">No tests taken yet.</div>
+</div>
+<div id="tRun" class="q" hidden>
+<div class="row" style="justify-content:space-between"><span id="tPos" style="font-weight:600"></span><span class="timer" id="tTime"></span></div>
+<div class="bar"><i id="tBar"></i></div>
+<div class="stem" id="tStem"></div>
+<div id="tOpts"></div>
+<div id="tWhy"></div>
+<div class="row" style="margin-top:10px">
+<button id="tBack">Back</button><button id="tFlag">Flag</button><button class="pri" id="tNext">Next</button><button id="tEnd">Finish test</button>
+</div>
+<div class="dots" id="tDots"></div>
+</div>
+<div id="tRes" class="q" hidden></div>
+</section>
+
+</div></main>
+
+<script>
+{
+const CH={law:"Law and enforcement",cdm:"CDM 2015",risk:"Risk and reporting",lead:"Leadership and communication",health:"Health and welfare",subs:"Substances, dust, asbestos",body:"Handling, noise, vibration, PPE",fire:"Fire, electricity, services",high:"High-risk work",env:"Environment"};
+
+const PLAN=[
+[1,"law","Law and enforcement",["Read chapter 1","Flashcards: law","Topic quiz: law"]],
+[2,"cdm","CDM 2015",["Read chapter 2","Flashcards: CDM","Topic quiz: CDM"]],
+[3,"risk","Risk, permits, RIDDOR",["Read chapter 3","Flashcards: risk","Topic quiz: risk"]],
+[4,"lead","Leadership + review",["Read chapter 4","Topic quiz: leadership","Again pile from days 1–3"]],
+[5,"health","Health and welfare",["Read chapter 5","Flashcards: health","Topic quiz: health"]],
+[6,"subs","COSHH, dust, asbestos",["Read chapter 6","Flashcards: substances","Topic quiz: substances"]],
+[7,"body","Handling, noise, vibration, PPE",["Read chapter 7","Flashcards + topic quiz","Learn the noise and HAV numbers"]],
+[8,"fire","Fire, electricity, services",["Read chapter 8","Flashcards + topic quiz","Start reading Key numbers daily"]],
+[9,"high","Working at height",["Read chapter 9 to Excavations","Flashcards: high-risk","Topic quiz: high-risk"]],
+[10,"high","Excavations, lifting, transport",["Finish chapter 9","Topic quiz: high-risk again","Again pile from days 5–9"]],
+[11,"env","Environment",["Read chapter 10","Flashcards + topic quiz","Key numbers sheet"]],
+[12,"","First full mock",["Full timed mock","Re-read chapters for every wrong answer","Again pile"]],
+[13,"","Second full mock",["Full timed mock","Topic quizzes on your two weakest chapters","Again pile until empty"]],
+[14,"","Final check",["Key numbers sheet","Full timed mock (aim 48+)","Read 'On the day' and rest"]]
+];
+
+const NUMS=[
+["5+","Employees: written H&S policy and recorded risk assessment"],
+["£5m","Minimum employers' liability insurance"],
+["21 days","Minimum time on an improvement notice; time to appeal to a tribunal"],
+["30 / 20 / 500","CDM notify: over 30 working days with over 20 workers at once, or over 500 person-days"],
+["10 days","RIDDOR report for death or specified injury (after reporting without delay)"],
+["15 days","RIDDOR report for an over-7-day injury"],
+["3 days","Over-3-day injury: record, don't report"],
+["3 years","Keep accident records; first aid certificates last 3 years"],
+["× 100,000","Accident frequency rate = accidents × 100,000 ÷ hours worked"],
+["3 months","Safety committee set up after two reps request it in writing"],
+["1 per 50","FAW first aiders on a site of over 50 workers"],
+["1 / 2 / 3 / 4 / 5","Toilets for 5 / 25 / 50 / 75 / 100 people"],
+["14 months","LEV thorough examination and test"],
+["40 years","Keep health surveillance records"],
+["0.1 mg/m³","WEL for respirable crystalline silica (8-hour TWA)"],
+["0.1 f/cm³","Asbestos control limit (4 hours)"],
+["14 days","Notice to the enforcing authority before licensed asbestos work"],
+["2000","Buildings built or refurbished before 2000 may contain asbestos"],
+["10 / 20","APF for FFP2 / FFP3 masks"],
+["80 dB(A)","Noise lower exposure action value (peak 135 dB(C))"],
+["85 dB(A)","Noise upper exposure action value (peak 137 dB(C)): hearing protection zones"],
+["87 dB(A)","Noise exposure limit value, counting hearing protection (peak 140 dB(C))"],
+["3 dB","Increase that doubles noise energy"],
+["2.5 m/s²","Hand-arm vibration action value A(8) = 100 points"],
+["5 m/s²","Hand-arm vibration limit value A(8) = 400 points"],
+["0.5 / 1.15","Whole-body vibration action / limit values (m/s²)"],
+["55 V","Maximum voltage to earth on 110 V centre-tapped-to-earth supply"],
+["60 min","Minimum fire watch after hot works stop"],
+["0800 111 999","National Gas Emergency Service"],
+["0.5 m","HSG47: no mechanical digging this close to a located service"],
+["950 mm","Minimum height of main guardrail"],
+["470 mm","Maximum unprotected gap between guardrails"],
+["7 days","Scaffold inspection interval (plus before first use and after events)"],
+["24 hours","Give a copy of a scaffold or excavation inspection report"],
+["Every shift","Excavation inspection"],
+["1 in 4","Ladder angle (75°); extend 1 m above landing"],
+["6 months","LOLER exam: lifting accessories and equipment that lifts people"],
+["12 months","LOLER exam: other lifting equipment"],
+["20.9%","Oxygen in normal air"],
+["110%","Bund capacity of largest container"],
+["10 m / 50 m","Refuel this far from watercourses / boreholes"],
+["2 years","Keep waste transfer notes"],
+["3 years","Keep hazardous waste consignment notes"],
+["0800 80 70 60","Environment Agency incident hotline"]
+];
+
+const CARDS=[
+["law","What does 'so far as is reasonably practicable' mean?","Weigh the risk against the cost, time and trouble of controlling it. You must act unless the cost is grossly disproportionate to the risk."],
+["law","HASAWA section 2 is about…","Employers' duties to their employees: safe plant, systems, substances, information, training, supervision, workplace and welfare."],
+["law","HASAWA section 3 is about…","Employers and self-employed must not put non-employees (public, visitors, other contractors) at risk."],
+["law","HASAWA section 7 is about…","Employees: take reasonable care of themselves and others, and co-operate with the employer."],
+["law","HASAWA section 8 is about…","No one may intentionally or recklessly interfere with or misuse anything provided for safety."],
+["law","HASAWA section 9 is about…","Employers can't charge employees for anything provided for safety, such as PPE."],
+["law","HASAWA section 37 is about…","Directors and senior managers can be personally prosecuted if an offence was committed with their consent, connivance or neglect."],
+["law","What legal status does an ACoP have?","Special status: if you don't follow it, you must prove you complied in another way that was just as good."],
+["law","When must you have a written H&S policy?","When you employ 5 or more people. It has three parts: statement of intent, organisation, arrangements."],
+["law","When must risk assessment findings be recorded?","When the employer has 5 or more employees (record the significant findings)."],
+["law","Improvement notice: key facts","Requires a breach to be put right in at least 21 days. Appeal to an employment tribunal within 21 days, which suspends the notice."],
+["law","Prohibition notice: key facts","Stops an activity with a risk of serious personal injury, usually immediately. An appeal does NOT suspend it."],
+["law","What is Fee for Intervention (FFI)?","HSE charges its hourly rate when an inspector finds a material breach of health and safety law."],
+["law","Corporate Manslaughter Act 2007: when is a company guilty?","When the way senior management organised its activities was a gross breach of a duty of care and caused a death."],
+["law","Corporate manslaughter penalties","Unlimited fine, remedial order and publicity order."],
+["law","Minimum employers' liability insurance cover","£5 million."],
+["law","Which regulations require a risk assessment?","Management of Health and Safety at Work Regulations 1999."],
+["law","Who needs a specific risk assessment under MHSWR?","Young persons (under 18) and new and expectant mothers."],
+["law","Criminal law vs civil law","Criminal: prosecution and punishment by the state. Civil: an injured person claims compensation (negligence)."],
+["law","Name the five safety sign types","Prohibition (red circle), mandatory (blue circle), warning (yellow triangle), safe condition (green), fire equipment (red rectangle)."],
+["law","What powers do HSE inspectors have?","Enter premises at any reasonable time, examine and investigate, take samples, photos and measurements, take statements, seize or make safe articles, issue notices, prosecute."],
+["law","Building Safety Act 2022: what is a higher-risk building?","At least 18 m high or 7 storeys, with at least 2 residential units. Overseen by the Building Safety Regulator (part of HSE)."],
+["law","What poster must be displayed for workers?","HSE's 'Health and safety law: what you need to know' poster, or the leaflet given to each worker."],
+["cdm","CDM 2015: when must a project be notified?","More than 30 working days with more than 20 workers at the same time at any point, OR more than 500 person-days."],
+["cdm","Who notifies HSE using form F10?","The client."],
+["cdm","When must a PD and PC be appointed?","When there is (or will be) more than one contractor."],
+["cdm","Who prepares the construction phase plan?","The principal contractor (or the contractor if there's only one). Before the construction phase starts."],
+["cdm","Who prepares the health and safety file?","The principal designer, who hands it to the client at the end (or to the PC if the PD's role ends first)."],
+["cdm","Is a construction phase plan needed for a one-contractor job?","Yes. Every project needs one. The H&S file is only needed with more than one contractor."],
+["cdm","Who provides pre-construction information?","The client (with help from the principal designer)."],
+["cdm","Who must provide site inductions under CDM?","The principal contractor."],
+["cdm","Domestic client: where do the duties go?","To the contractor (single contractor) or the principal contractor (more than one), or the PD if agreed in writing."],
+["cdm","Designers' duty under CDM","Eliminate foreseeable risks by design, reduce or control the rest, and pass on information about remaining risks."],
+["cdm","What goes in the health and safety file?","Information for future work: as-built drawings, residual hazards, services, materials, maintenance and demolition information."],
+["cdm","When must welfare be provided under CDM?","From the start of the construction phase (Schedule 2)."],
+["cdm","Who is the temporary works co-ordinator?","The person (BS 5975) who makes sure temporary works are designed, checked and installed properly and gives permission to load and strike."],
+["cdm","What does CDM require before demolition?","A written plan for the demolition (plus an R&D asbestos survey)."],
+["risk","Hazard vs risk","Hazard: something with potential to cause harm. Risk: likelihood of harm combined with its severity."],
+["risk","HSE's five steps to risk assessment","1 Identify hazards 2 Decide who might be harmed and how 3 Evaluate risks, decide precautions 4 Record and implement 5 Review and update."],
+["risk","Hierarchy of control (ERIC-PD)","Eliminate, Reduce/substitute, Isolate, Control, PPE, Discipline."],
+["risk","What is a method statement?","A step-by-step safe system of work, built from the risk assessment, briefed to the workers before they start."],
+["risk","When is a permit to work used?","For high-risk work: hot works, confined spaces, electrical isolation, digging near services, roof work, loading or striking temporary works."],
+["risk","Leading vs lagging indicators","Leading (active): inspections, audits, training, near-miss reports. Lagging (reactive): accidents, ill health, damage."],
+["risk","Accident frequency rate formula","Number of reportable accidents × 100,000 ÷ total hours worked."],
+["risk","What is a near miss?","An event that could have caused injury or damage but didn't. Report and investigate it."],
+["risk","RIDDOR: death or specified injury","Report without delay; full report within 10 days."],
+["risk","RIDDOR: over-7-day injury","Report within 15 days of the accident (the 7 days don't count the day of the accident)."],
+["risk","RIDDOR: over-3-day injury","Record it (accident book); no need to report."],
+["risk","Name five RIDDOR specified injuries","Fractures (not fingers, thumbs, toes); amputation; loss of sight; serious burns; scalping; loss of consciousness from head injury or asphyxia; crush injury to head or torso."],
+["risk","Name three RIDDOR dangerous occurrences","Collapse of lifting equipment; collapse of scaffold over 5 m; contact with overhead power lines; unintended collapse of a structure; electrical short circuit causing fire."],
+["risk","Name four reportable occupational diseases","HAVS, carpal tunnel syndrome, occupational dermatitis, occupational asthma, tendonitis, occupational cancer."],
+["risk","How long keep accident records?","At least 3 years."],
+["risk","Three levels of accident cause","Immediate, underlying and root causes."],
+["risk","Member of the public hurt: reportable?","Yes, if they are taken from the site straight to hospital for treatment."],
+["lead","What should a toolbox talk be like?","Short (10–15 min), about the current work, held at the workplace, two-way, attendance recorded."],
+["lead","What should a site induction cover?","Site rules, hazards, emergency procedures, first aid, welfare, traffic routes, permits, reporting, who's who."],
+["lead","You see someone working unsafely. What do you do?","Stop the work safely straight away, explain why, agree a safe way, follow up and record it."],
+["lead","Workers keep taking a shortcut. Best response?","Find out why (time, equipment, planning) and fix the cause, while making clear it must stop."],
+["lead","Union consultation regulations","Safety Representatives and Safety Committees Regulations 1977."],
+["lead","Non-union consultation regulations","Health and Safety (Consultation with Employees) Regulations 1996."],
+["lead","Two safety reps ask in writing for a committee. Deadline?","It must be set up within 3 months."],
+["lead","What does competence mean?","A mix of skills, knowledge, training and experience (and attitude) to do the job safely."],
+["lead","What are SSSTS and SMSTS?","CITB site safety courses for supervisors (SSSTS) and managers (SMSTS)."],
+["lead","Which card schemes cover plant, scaffolding, MEWPs and towers?","Plant: CPCS/NPORS. Scaffolding: CISRS. MEWPs: IPAF. Towers: PASMA."],
+["health","List the welfare facilities CDM requires","Toilets, washing (hot and cold or warm water, soap, towels), drinking water, changing rooms and lockers, drying, rest facilities with heating and a way to boil water and heat food."],
+["health","Toilets needed for 26–50 people","3."],
+["health","First aid on a construction site of 5–50 people","At least one first aider trained in EFAW or FAW (based on the needs assessment)."],
+["health","First aid on a site of over 50 people","At least one FAW-trained first aider for every 50 people."],
+["health","How long do FAW and EFAW certificates last?","3 years."],
+["health","When is health surveillance required?","When risk remains after controls: noise over 85 dB(A), HAV over the action value, respiratory sensitisers, skin hazards, lead, asbestos."],
+["health","What is leptospirosis and how is it controlled?","Weil's disease, from rat urine in water and wet ground. Cover cuts, wash hands, control rats, tell the GP if flu-like symptoms."],
+["health","Why is wet cement harmful?","It's alkaline: causes burns and dermatitis. Avoid contact, wear gloves and long sleeves, wash off quickly."],
+["health","HSE Management Standards for stress","Demands, control, support, relationships, role, change."],
+["health","Worker seems under the influence on site. What do you do?","Remove them from safety-critical work immediately, safely and privately, then follow the drugs and alcohol policy."],
+["health","Why does construction need occupational health?","Far more construction workers die from work-related ill health (asbestos, silica) than from accidents."],
+["subs","What does COSHH stand for?","Control of Substances Hazardous to Health Regulations 2002."],
+["subs","What substances are NOT covered by COSHH?","Asbestos, lead and radioactive substances (they have their own regulations)."],
+["subs","Where do you find hazard information for a product?","The safety data sheet from the supplier (and the product label)."],
+["subs","How often must LEV be thoroughly examined?","At least every 14 months."],
+["subs","Where are workplace exposure limits published?","HSE's EH40."],
+["subs","WEL for respirable crystalline silica","0.1 mg/m³ (8-hour time-weighted average)."],
+["subs","Diseases from silica dust","Silicosis, COPD, lung cancer."],
+["subs","Best way to control dust when cutting blocks or kerbs","Use a method that avoids cutting, or water suppression or on-tool extraction; RPE as well, not instead."],
+["subs","APF of FFP3 and FFP2","FFP3 = 20; FFP2 = 10."],
+["subs","Why must workers be clean-shaven for tight-fitting masks?","Stubble breaks the face seal. A face-fit test checks the seal."],
+["subs","Which buildings may contain asbestos?","Any built or refurbished before 2000."],
+["subs","Four asbestos diseases","Mesothelioma, asbestos-related lung cancer, asbestosis, diffuse pleural thickening."],
+["subs","Survey needed before refurbishment or demolition","A refurbishment and demolition (R&D) asbestos survey."],
+["subs","Asbestos control limit","0.1 fibres per cm³ averaged over 4 hours."],
+["subs","Notice before licensed asbestos work","14 days to the enforcing authority."],
+["subs","You find suspected asbestos. What do you do?","Stop work, keep people away, don't disturb it, tell the supervisor, get it sampled."],
+["subs","How is asbestos waste bagged?","Double-bagged: red inner bag with asbestos warning, clear outer. Hazardous waste with a consignment note."],
+["subs","How long keep health surveillance records?","40 years."],
+["body","Manual handling: the three steps","Avoid, assess, reduce."],
+["body","What does TILE stand for?","Task, Individual, Load, Environment (plus Other factors)."],
+["body","Is there a legal weight limit for manual handling?","No. Use the risk assessment; HSE guideline figures are not limits."],
+["body","Noise lower exposure action value","80 dB(A) daily, 135 dB(C) peak: inform, train, hearing protection on request."],
+["body","Noise upper exposure action value","85 dB(A) daily, 137 dB(C) peak: hearing protection zones, compulsory protection, health surveillance."],
+["body","Noise exposure limit value","87 dB(A) daily, 140 dB(C) peak, taking hearing protection into account."],
+["body","What does a 3 dB increase do?","Doubles the noise energy (halves the safe exposure time)."],
+["body","Hand-arm vibration action and limit values","Action 2.5 m/s² A(8) (100 points); limit 5 m/s² A(8) (400 points)."],
+["body","Whole-body vibration action and limit values","Action 0.5 m/s²; limit 1.15 m/s²."],
+["body","Symptoms of HAVS","Tingling, numbness, white fingers (blanching), loss of grip and dexterity."],
+["body","Ways to reduce HAV","Different method (avoid breaking out), low-vibration tools, maintenance, limit trigger time, job rotation, warm hands, health surveillance."],
+["body","Five PPE requirements","Suitable, fitted, compatible, maintained, with training, free of charge (and last resort)."],
+["body","Who must the PPE Regulations protect since 2022?","Employees and limb (b) workers (casual workers)."],
+["fire","What is the fire triangle?","Heat, fuel and oxygen. Take one away and the fire goes out."],
+["fire","Extinguisher colours","Water red, foam cream, CO₂ black, dry powder blue, wet chemical yellow."],
+["fire","Which extinguisher for an electrical fire?","CO₂ (or dry powder)."],
+["fire","Fire watch after hot works","At least 60 minutes after work stops, with later checks."],
+["fire","How should LPG cylinders be stored?","Outside, upright, in a secure ventilated cage, away from drains, excavations and basements (LPG is heavier than air)."],
+["fire","Max voltage to earth on 110 V CTE","55 V."],
+["fire","Site voltage colour codes","110 V yellow, 230 V blue, 400 V red."],
+["fire","Which tools are safest on site?","Battery-powered, then 110 V CTE. 230 V only with an RCD."],
+["fire","Guidance for overhead power lines","HSE GS6: contact the network operator, barriers to keep plant away, goalposts at crossing points."],
+["fire","Guidance for underground services","HSE HSG47: plan, locate (CAT and Genny), dig safely (hand-dig trial holes)."],
+["fire","Plant touches an overhead line. What should the operator do?","Stay in the cab if safe. If forced out, jump clear without touching machine and ground together; keep others away."],
+["fire","Usual colour of gas pipes","Yellow. (Water blue, electricity black or red, telecoms grey or white.) Never rely on colour."],
+["fire","You smell gas while digging","Clear the area, no ignition sources, call 0800 111 999."],
+["fire","Which regulations cover work equipment?","PUWER 1998 (Provision and Use of Work Equipment Regulations)."],
+["fire","Who may change an abrasive wheel?","Only someone trained and competent to do it."],
+["high","Work at height hierarchy","Avoid, prevent (collective before personal), mitigate."],
+["high","Is there a minimum height for 'work at height'?","No. Anywhere a person could fall and be injured, including into an excavation."],
+["high","Minimum main guardrail height","950 mm."],
+["high","Maximum gap between guardrails","470 mm."],
+["high","When must a scaffold be inspected?","Before first use, after anything affecting stability (e.g. high wind, alteration), and at least every 7 days."],
+["high","Scaffold inspection report: timing and keeping","Written by end of shift, copy given within 24 hours; kept on site until work ends, then 3 months."],
+["high","Ladder angle","1 in 4 (about 75°): 1 unit out for every 4 up. Extend 1 m above the landing."],
+["high","When is a ladder acceptable?","For short-duration (around 30 minutes), light, low-risk work when nothing better is justified."],
+["high","Why does any harness use need a rescue plan?","Suspension trauma: a worker hanging in a harness can lose consciousness quickly."],
+["high","Harness in a boom-type MEWP","Full body harness with a short work restraint lanyard, attached to the anchor in the basket."],
+["high","When must excavations be inspected?","At the start of every shift, after any event affecting stability, and after any fall of material."],
+["high","What stops tipping lorries falling into an excavation?","Stop blocks, set well back from the edge."],
+["high","What makes a space 'confined'?","It's enclosed and has a specified risk: lack of oxygen, toxic gas, fire, drowning, free-flowing solids, heat."],
+["high","First consideration for a confined space","Avoid entry. If not possible: safe system of work and rescue arrangements before entry."],
+["high","Oxygen level in normal air","About 20.9%."],
+["high","Who plans a lifting operation?","The appointed person (BS 7121), who writes the lift plan."],
+["high","LOLER thorough examinations","6 months: lifting accessories and equipment lifting people. 12 months: other lifting equipment. Or per an exam scheme."],
+["high","Best way to control site traffic","Segregate people and vehicles; minimise reversing; vehicle marshals where reversing is needed."],
+["high","What is a fragile surface and how do you control it?","Something that won't hold a person (roof lights, cement sheets). Never walk on it: cover, guard, staging, signs."],
+["high","Which code covers street works signing?","Safety at Street Works and Road Works code of practice (the Red Book); Chapter 8 for traffic management."],
+["env","The waste hierarchy","Prevent, re-use, recycle, other recovery, dispose."],
+["env","Waste duty of care comes from…","Environmental Protection Act 1990, section 34."],
+["env","How long keep waste transfer notes?","2 years."],
+["env","How long keep hazardous waste consignment notes?","3 years."],
+["env","What must you check about a waste carrier?","That they are a registered waste carrier and take the waste to a permitted site."],
+["env","Required bund capacity for fuel storage","110% of the largest container."],
+["env","How far from watercourses and boreholes should you refuel?","At least 10 m from watercourses and drains; 50 m from boreholes and wells."],
+["env","Where do surface water drains go?","Straight to rivers and streams (no treatment)."],
+["env","Diesel spill on site: steps","Stop the source, contain (spill kit, block drains), clean up, dispose as hazardous waste, report."],
+["env","Environment Agency incident hotline","0800 80 70 60."],
+["env","Where can concrete wagons wash out?","Only in a designated, lined washout area, never near drains or water."],
+["env","Control of Pollution Act 1974: s60 vs s61","s60: local authority imposes conditions on noisy work. s61: contractor applies for prior consent."],
+["env","Ways to control dust nuisance","Damping down, wheel washes, sweeping roads, sheeting lorries, covering stockpiles, on-tool suppression."],
+["env","Nesting birds found in a hedge to be removed","Stop, leave the nest undisturbed, get an ecologist. It's an offence to damage an active nest."],
+["env","Bats found in a roof","Stop work, leave them, call an ecologist. Bats and roosts are protected; a licence may be needed."],
+["env","Japanese knotweed on site","Don't disturb or spread it; specialist treatment; it's controlled waste for licensed disposal."],
+["env","Giant hogweed hazard","Sap causes severe skin burns in sunlight."],
+["env","Before work on trees","Check for Tree Preservation Orders and conservation areas with the local authority."]
+];
+
+const Q=[
+["law","What is the main Act covering health and safety at work in Great Britain?",["Health and Safety at Work etc. Act 1974","Construction (Design and Management) Regulations 2015","Factories Act 1961","Management of Health and Safety at Work Regulations 1999"],0,"HASAWA 1974 is the enabling Act; most other duties are regulations made under it."],
+["law","'So far as is reasonably practicable' means:",["Balancing the risk against the cost, time and trouble of controlling it","Doing everything physically possible whatever the cost","Doing what the client agrees to pay for","Following HSE guidance word for word"],0,"You must act unless the cost is grossly disproportionate to the risk."],
+["law","An employer must have a written health and safety policy when it employs:",["5 or more people","10 or more people","20 or more people","Anyone at all"],0,"HASAWA s2(3): 5 or more employees."],
+["law","An inspector serves a prohibition notice on your scaffold work. What happens?",["The activity must stop as the notice says, even if you appeal","You have 21 days to stop the work","The work can carry on while you appeal","It's advice only"],0,"A prohibition notice usually takes effect immediately and an appeal does not suspend it."],
+["law","What is the minimum period an improvement notice gives to put things right?",["21 days","7 days","14 days","28 days"],0,"At least 21 days, the same as the appeal period."],
+["law","When does HSE charge a Fee for Intervention?",["When an inspector finds a material breach of the law","At every site visit","Only after a prosecution","Whenever an accident is reported"],0,"FFI recovers HSE's costs where there's a material breach."],
+["law","Under section 7 of HASAWA, employees must:",["Take reasonable care of themselves and others and co-operate with their employer","Buy their own PPE","Write their own risk assessments","Investigate accidents"],0,"Section 7 sets the employee's duties."],
+["law","An employer asks workers to pay for replacement safety boots. Under HASAWA this is:",["Not allowed: section 9 bans charging for safety equipment","Allowed if the boots were lost","Allowed for agency workers","Allowed if deducted monthly"],0,"Section 9: no charge for anything required for safety."],
+["law","What is the legal status of an Approved Code of Practice?",["If you don't follow it, you must show you complied in an equally good way","It is an Act of Parliament","It is optional and has no legal weight","It only applies to HSE inspectors"],0,"ACoPs have special legal status in court."],
+["law","A director could be prosecuted personally under section 37 of HASAWA when:",["An offence was committed with their consent, connivance or neglect","Any accident happens on site","The company makes a loss","They didn't attend a safety meeting"],0,"Section 37 makes senior people personally liable."],
+["law","What is the minimum cover required under the Employers' Liability (Compulsory Insurance) Act?",["£5 million","£1 million","£2 million","£10 million"],0,"At least £5 million."],
+["law","A company can be convicted of corporate manslaughter when:",["The way senior management ran things was a gross breach of duty that caused a death","Any worker is killed","A director is negligent at home","A member of the public is injured"],0,"Corporate Manslaughter and Corporate Homicide Act 2007."],
+["cdm","A project must be notified to HSE when it is expected to:",["Last over 30 working days with over 20 workers at once, or exceed 500 person-days","Last over 30 days in any case","Exceed 300 person-days","Involve more than one contractor"],0,"Those are the CDM 2015 notification triggers."],
+["cdm","Who has the duty to notify a project to HSE?",["The client","The principal contractor","The principal designer","The architect"],0,"The client notifies (F10), though someone may do it for them."],
+["cdm","Who draws up the construction phase plan where there's more than one contractor?",["The principal contractor","The client","The principal designer","Each contractor separately"],0,"The PC, before the construction phase starts."],
+["cdm","Who prepares the health and safety file?",["The principal designer","The principal contractor","The building control officer","The client's insurer"],0,"The PD prepares it and hands it to the client at the end."],
+["cdm","When must a client appoint a principal designer and principal contractor?",["When there is more than one contractor","Only on notifiable projects","Only for demolition","Only over £250,000"],0,"More than one contractor triggers both appointments."],
+["cdm","A homeowner has an extension built by two contractors. Who normally takes on the client duties?",["The principal contractor","The homeowner","The local authority","HSE"],0,"Domestic client duties pass to the PC (or the PD if agreed in writing)."],
+["cdm","Which of these is needed on EVERY construction project?",["A construction phase plan","A health and safety file","Notification to HSE","A principal designer"],0,"Every project needs a construction phase plan."],
+["cdm","Who must make sure every worker gets a site induction?",["The principal contractor","The client","The designer","HSE"],0,"A PC duty under CDM."],
+["cdm","What is the role of a temporary works co-ordinator?",["Make sure temporary works are designed, checked and installed properly and permit loading and striking","Order scaffolding materials","Notify HSE about the project","Write the H&S file"],0,"BS 5975 role."],
+["cdm","When must welfare facilities be in place under CDM?",["From the start of the construction phase","Within the first week","Once there are 20 workers","Only on notifiable projects"],0,"From day one."],
+["risk","What is the difference between a hazard and a risk?",["A hazard can cause harm; risk is the likelihood and severity of that harm","They mean the same","Risk is the thing; hazard is the chance","A hazard only applies to chemicals"],0,"Classic definition."],
+["risk","What is the first step in HSE's five steps to risk assessment?",["Identify the hazards","Record the findings","Decide on PPE","Review the assessment"],0,"Identify hazards, then who might be harmed, then evaluate."],
+["risk","In the hierarchy of control, which is most effective?",["Eliminate the hazard","Provide PPE","Train the workers","Put up signs"],0,"Elimination removes the hazard altogether."],
+["risk","What is the main purpose of a method statement?",["To set out a safe sequence of work that workers are briefed on","To price the work","To record accidents","To replace the risk assessment"],0,"It turns the risk assessment into a safe system of work."],
+["risk","Which job would normally need a permit to work?",["Entering a confined space","Sweeping the site office","Unloading a van by hand","Painting a fence at ground level"],0,"Permits control high-risk activities."],
+["risk","A worker is off work for 9 days after an accident. When must it be reported?",["Within 15 days of the accident","Within 7 days","Within 24 hours","It only needs recording"],0,"Over-7-day injuries: report within 15 days."],
+["risk","Which of these is a RIDDOR specified injury?",["A fractured arm","A broken toe","A sprained ankle","A cut needing stitches"],0,"Fractures count except fingers, thumbs and toes."],
+["risk","A worker is off for 4 days after an injury. Under RIDDOR you must:",["Record it, but you don't need to report it","Report it within 15 days","Report it immediately","Do nothing"],0,"Over-3-day: record only."],
+["risk","Which of these is a dangerous occurrence under RIDDOR?",["A crane's jib contacting an overhead power line","A worker slipping without injury","A delivery arriving late","A broken window"],0,"Contact with overhead lines is listed."],
+["risk","Which is a leading (active) indicator of safety performance?",["Number of site inspections done","Number of reportable accidents","Days lost to injury","Number of HSE notices"],0,"Leading indicators measure activity before harm."],
+["risk","Accident frequency rate is calculated as:",["Reportable accidents × 100,000 ÷ hours worked","Accidents ÷ number of workers","Accidents × 1,000 ÷ days worked","Hours worked ÷ accidents"],0,"Standard UK formula."],
+["risk","How long should accident book records be kept?",["At least 3 years","1 year","6 months","40 years"],0,"RIDDOR records: at least 3 years."],
+["risk","Why should near misses be reported?",["They show where an accident could happen so it can be prevented","To find someone to blame","Because HSE must be told about them all","They count towards bonus targets"],0,"Near misses are free lessons."],
+["lead","What makes the most effective toolbox talk?",["Short, about the work being done, two-way, at the workplace","A long lecture in the canteen","A leaflet left in the welfare cabin","An email to all staff"],0,"Short, relevant and interactive."],
+["lead","You see a worker cutting blocks without dust control. What should you do first?",["Stop the work safely and talk to them about doing it properly","Note it for the next monthly meeting","Report them to HSE","Ignore it if they're nearly done"],0,"Intervene immediately, explain, put it right."],
+["lead","Several workers keep removing their hearing protection. What is the best management approach?",["Find out why, involve them in choosing suitable protection, then enforce","Dismiss them","Put up more signs","Allow it if the work is short"],0,"Tackle the cause (comfort, fit, communication) and enforce."],
+["lead","Which regulations cover consultation in a non-union workplace?",["Health and Safety (Consultation with Employees) Regulations 1996","Safety Representatives and Safety Committees Regulations 1977","CDM 2015 only","Working Time Regulations 1998"],0,"The 1996 regulations."],
+["lead","Two union safety reps ask in writing for a safety committee. It must be set up within:",["3 months","1 month","6 months","12 months"],0,"3 months."],
+["lead","A new worker has limited English. How do you make sure they understand the induction?",["Use an interpreter, pictures and demonstration and check understanding","Give them the written induction to read","Ask them to sign that they understood","Leave them to watch others"],0,"Check real understanding."],
+["lead","Which is the best sign of a positive safety culture?",["Workers report near misses and stop unsafe work without fear","There are lots of safety signs","No accidents are reported","Managers rarely visit the site"],0,"Open reporting and empowerment."],
+["health","How many toilets are recommended for 40 people?",["3","2","4","5"],0,"26–50 people: 3 toilets."],
+["health","Which is a welfare requirement on site?",["Hot and cold (or warm) running water, soap and towels","A canteen serving hot meals","Showers for every worker on every site","A gym"],0,"Washing facilities are required; showers only where the work needs them."],
+["health","On a construction site of 30 workers, first aid should include at least:",["One first aider trained in EFAW or FAW","An appointed person only","A nurse","Nothing if the hospital is near"],0,"5–50 workers on higher-hazard work."],
+["health","How long are FAW and EFAW certificates valid?",["3 years","1 year","2 years","5 years"],0,"3 years."],
+["health","Leptospirosis is spread mainly by:",["Rat urine in water or wet ground","Dust from cement","Contaminated drinking cups","Mosquitoes"],0,"Cover cuts, wash hands, control rats."],
+["health","Which of these needs health surveillance?",["Regular use of vibrating tools above the action value","Office work","Driving a car to site","Using a tape measure"],0,"HAV above the EAV requires health surveillance."],
+["health","Which is one of HSE's six Management Standards for stress?",["Control","Salary","Holidays","Overtime"],0,"Demands, control, support, relationships, role, change."],
+["health","A worker smells of alcohol and is due to drive a dumper. What do you do?",["Stop them doing safety-critical work and follow the company policy","Let them work if they say they're fine","Tell them to drink coffee first","Send them to drive home"],0,"Remove from risk at once; don't let them drive."],
+["health","Which causes more deaths of construction workers each year?",["Work-related ill health, such as asbestos and silica disease","Falls from height","Being struck by vehicles","Electrocution"],0,"Ill health kills far more than accidents."],
+["subs","Which of these is NOT covered by COSHH?",["Asbestos","Cement","Solvent-based paint","Silica dust"],0,"Asbestos has its own regulations."],
+["subs","How often must local exhaust ventilation be thoroughly examined and tested?",["At least every 14 months","Every 6 months","Every 3 years","Only when it breaks"],0,"COSHH requires at least every 14 months."],
+["subs","What is the WEL for respirable crystalline silica?",["0.1 mg/m³","1 mg/m³","5 mg/m³","0.01 mg/m³"],0,"8-hour TWA."],
+["subs","What's the best way to control dust when cutting concrete kerbs?",["Water suppression or on-tool extraction, with RPE as well","A disposable nuisance mask","Working upwind","Cutting faster"],0,"Control at source, then RPE."],
+["subs","What is the assigned protection factor of an FFP3 mask?",["20","10","4","40"],0,"FFP3 = 20, FFP2 = 10."],
+["subs","A worker with a beard needs RPE for dusty work. What is suitable?",["A powered hood or helmet that doesn't rely on a face seal","An FFP3 mask without a fit test","A tighter FFP2 mask","No RPE if they stand back"],0,"Tight-fitting RPE can't seal on facial hair."],
+["subs","Before refurbishing a 1970s office, which survey is needed?",["A refurbishment and demolition asbestos survey","A management survey","No survey if no one has complained","A visual walk-round"],0,"R&D survey before refurbishment or demolition."],
+["subs","Your team uncovers a suspicious board behind a panel. What do you do?",["Stop work, keep people out, report it and get it tested","Wet it and remove it","Carry on carefully","Bag it as general waste"],0,"Treat suspected asbestos as asbestos until proven otherwise."],
+["subs","How much notice must be given before licensed asbestos work?",["14 days","7 days","21 days","None"],0,"14 days to the enforcing authority."],
+["subs","What is the asbestos control limit?",["0.1 fibres/cm³ over 4 hours","1 fibre/cm³ over 8 hours","0.01 fibres/cm³ over 1 hour","There is no limit"],0,"0.1 f/cm³, 4-hour average."],
+["body","What is the first thing to do about hazardous manual handling?",["Avoid it where reasonably practicable","Train everyone to lift properly","Issue gloves","Assess every lift"],0,"Avoid, assess, reduce."],
+["body","In TILE, the 'E' stands for:",["Environment","Equipment","Effort","Exposure"],0,"Task, Individual, Load, Environment."],
+["body","At which daily noise level must hearing protection zones be set up?",["85 dB(A)","80 dB(A)","87 dB(A)","75 dB(A)"],0,"The upper exposure action value."],
+["body","At the lower exposure action value (80 dB(A)), employers must:",["Give information and training and provide hearing protection on request","Make hearing protection compulsory","Stop the work","Do nothing"],0,"Compulsory protection starts at 85."],
+["body","Which noise value takes hearing protection into account?",["The exposure limit value, 87 dB(A)","The lower action value","The upper action value","None of them"],0,"Only the ELV allows for hearing protection."],
+["body","Increasing noise by 3 dB:",["Doubles the noise energy","Makes no real difference","Halves the noise","Increases it by 3%"],0,"Decibels are logarithmic."],
+["body","What is the daily exposure action value for hand-arm vibration?",["2.5 m/s² A(8)","5 m/s² A(8)","0.5 m/s² A(8)","1.15 m/s² A(8)"],0,"EAV 2.5; ELV 5."],
+["body","Which is a symptom of hand-arm vibration syndrome?",["Tingling and white fingers","Hearing loss","Skin rash on the face","Back pain"],0,"Vibration white finger."],
+["body","When should PPE be used?",["As the last resort when other controls can't control the risk","First, because it's quick","Only when HSE visits","Instead of a risk assessment"],0,"PPE is the last line of defence."],
+["fire","Which three things make up the fire triangle?",["Heat, fuel and oxygen","Heat, smoke and fuel","Oxygen, nitrogen and fuel","Sparks, wood and wind"],0,"Remove any one to stop the fire."],
+["fire","A CO₂ extinguisher has which colour band?",["Black","Red","Cream","Blue"],0,"CO₂ black; suitable for electrical fires."],
+["fire","How long should a fire watch continue after hot work finishes?",["At least 60 minutes","10 minutes","Until the welder leaves","It isn't needed if a permit was issued"],0,"At least an hour, with later checks."],
+["fire","Why must LPG cylinders not be stored near drains or basements?",["LPG is heavier than air and collects in low places","LPG is lighter than air","They might rust","To stop theft"],0,"Leaked gas sinks and can ignite."],
+["fire","What is the maximum voltage to earth on a 110 V centre-tapped-to-earth supply?",["55 V","110 V","25 V","230 V"],0,"Reduces shock severity."],
+["fire","Which colour are 110 V plugs and cables?",["Yellow","Blue","Red","Green"],0,"230 V blue, 400 V red."],
+["fire","Before digging near buried services, you should:",["Check drawings, scan with a CAT and Genny, and hand-dig trial holes","Dig quickly with a mini-digger","Rely on the colour of any pipe found","Assume there's nothing if drawings show nothing"],0,"HSG47: plan, locate, dig safely."],
+["fire","An excavator must work near an overhead power line. What's the first step?",["Contact the network operator to divert or switch off the line","Use a banksman only","Put up a warning sign","Work slowly"],0,"GS6: remove the hazard first."],
+["fire","Which regulations cover the safe use of power tools and machinery?",["PUWER 1998","LOLER 1998","COSHH 2002","RIDDOR 2013"],0,"Provision and Use of Work Equipment Regulations."],
+["fire","You smell gas while excavating. What should you do?",["Clear the area, remove ignition sources, call 0800 111 999","Keep digging to find the leak","Light a match to check","Cover the trench and leave"],0,"National Gas Emergency Service."],
+["high","What is the correct order of the work at height hierarchy?",["Avoid, prevent, mitigate","Mitigate, prevent, avoid","Prevent, avoid, mitigate","Train, equip, supervise"],0,"Avoid first."],
+["high","Which gives the best protection for roof edge work?",["Collective protection such as guardrails or scaffold","A harness and lanyard","A safety net only","A warning sign"],0,"Collective before personal."],
+["high","Minimum height of a main guardrail:",["950 mm","910 mm","1,100 mm","800 mm"],0,"Work at Height Regulations Schedule 2."],
+["high","Maximum unprotected gap between guardrails:",["470 mm","500 mm","300 mm","600 mm"],0,"Schedule 2."],
+["high","A scaffold must be inspected:",["Before first use, after events affecting stability, and at least every 7 days","Monthly","Only after high winds","Once when erected"],0,"Work at Height Regulations."],
+["high","The correct angle for a leaning ladder is:",["1 in 4 (about 75°)","1 in 2 (about 60°)","1 in 8","Vertical"],0,"One out for every four up."],
+["high","Why must there be a rescue plan whenever a harness is used?",["A suspended worker can suffer suspension trauma quickly","HSE needs a copy","The harness might be stolen","It's optional"],0,"Rescue must be fast."],
+["high","Excavations must be inspected:",["At the start of every shift","Weekly","Monthly","Only after rain"],0,"Plus after events and falls of material."],
+["high","A worker collapses in a manhole. What should others do?",["Raise the alarm and follow the emergency rescue plan; don't enter without equipment","Go in straight away to pull them out","Wait for them to recover","Pour water in"],0,"Untrained rescuers often become casualties."],
+["high","How often must lifting accessories such as slings be thoroughly examined?",["At least every 6 months","Every 12 months","Every 3 years","Only when damaged"],0,"LOLER: 6 months for accessories and people-lifting equipment."],
+["high","Who plans a crane lift and writes the lift plan?",["The appointed person","The slinger","The crane driver alone","The client"],0,"BS 7121."],
+["high","What's the most effective way to protect pedestrians from site vehicles?",["Segregate pedestrian and vehicle routes","Hi-vis clothing only","Tell drivers to look out","Reverse slowly"],0,"Segregation beats PPE and warnings."],
+["high","How should a fragile roof be dealt with?",["Never walk on it; use staging, covers and guardrails","Walk only on the bolt lines","Walk carefully in soft shoes","Spread your weight on all fours"],0,"Falls through fragile roofs kill every year."],
+["env","What sits at the top of the waste hierarchy?",["Prevention (reduce)","Recycling","Disposal","Energy recovery"],0,"Prevent, re-use, recycle, recover, dispose."],
+["env","How long must waste transfer notes be kept?",["2 years","6 months","5 years","10 years"],0,"Hazardous consignment notes: 3 years."],
+["env","A bund around a fuel tank must hold at least:",["110% of the largest container","100%","90%","50%"],0,"Oil storage good practice and regulations."],
+["env","Where should concrete wagons wash out?",["A designated, lined washout area","Into the nearest surface water drain","Into the foul drain","On a grass verge"],0,"Cement washout is highly alkaline."],
+["env","Diesel is leaking from a plant machine. What's the first thing to do?",["Stop the source and contain the spill","Hose it into the drain","Cover it with soil and leave it","Wait until the end of the day"],0,"Stop, contain, clean up, report."],
+["env","Before felling a tree, you find an active bird's nest. What do you do?",["Stop, leave it alone and get an ecologist's advice","Move the nest to another tree","Fell it quickly","Remove only the eggs"],0,"Damaging an active nest is an offence."],
+["env","What should you do if you find Japanese knotweed on site?",["Don't disturb it; get specialist treatment and licensed disposal","Strim it and spread the cuttings","Burn it on site","Put it in the general waste skip"],0,"It spreads from tiny fragments and is controlled waste."],
+["env","Under the Control of Pollution Act, a section 61 consent is:",["Prior consent for noisy work, applied for by the contractor","A waste carrier licence","A fine for pollution","A tree felling licence"],0,"s60 is the local authority's notice; s61 is prior consent."],
+["env","Surface water drains on site normally lead to:",["Rivers and streams, untreated","A sewage treatment works","A soakaway that filters everything","The water company's reservoir"],0,"Which is why nothing but clean rainwater can go in them."],
+["env","How far from a watercourse should fuel normally be stored and plant refuelled?",["At least 10 m","At least 1 m","At least 2 m","Distance doesn't matter"],0,"10 m from watercourses, 50 m from boreholes."]
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="citb-map-v1";
+let S={days:{},cards:{},hist:[]};
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* routing */
+const VIEWS=["plan","guide","numbers","cards","test"];
+function route(){
+  const h=location.hash.slice(1);
+  let v=VIEWS.includes(h)?h:(h.startsWith("g-")?"guide":"plan");
+  document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+  document.querySelectorAll("#tabs a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
+  if(v==="plan")drawPlan();
+  if(h.startsWith("g-")){const t=document.getElementById(h);if(t)t.scrollIntoView()}else window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+
+/* plan */
+function drawPlan(){
+  const done=Object.keys(S.days).filter(k=>S.days[k]).length;
+  const next=(PLAN.find(p=>!S.days[p[0]])||PLAN[13])[0];
+  const known=Object.values(S.cards).filter(v=>v===1).length;
+  const best=S.hist.filter(h=>h.full).reduce((m,h)=>Math.max(m,h.score),-1);
+  $("#stats").innerHTML=[
+   ["Days done",done+" / 14",done/14],
+   ["Flashcards known",known+" / "+CARDS.length,known/CARDS.length],
+   ["Best full mock",best<0?"—":best+" / 50",best<0?0:best/50]
+  ].map(s=>`<div class="stat"><span class="muted">${s[0]}</span><b>${s[1]}</b><div class="bar"><i style="width:${Math.round(s[2]*100)}%"></i></div></div>`).join("")+
+  `<div class="stat"><span class="muted">Up next</span><b>Day ${next}</b><a href="${PLAN[next-1][1]?"#g-"+PLAN[next-1][1]:"#test"}">${PLAN[next-1][2]} →</a></div>`;
+  $("#days").innerHTML=PLAN.map(p=>`<div class="day${S.days[p[0]]?" done":""}${p[0]===next?" today":""}">
+   <span class="n">Day ${p[0]}</span><h3>${p[2]}</h3>
+   <ul>${p[3].map(t=>`<li>${t}</li>`).join("")}</ul>
+   ${p[1]?`<a href="#g-${p[1]}">Open chapter</a>`:`<a href="#test">Open mock test</a>`}
+   <label><input type="checkbox" data-d="${p[0]}" ${S.days[p[0]]?"checked":""}> Done</label></div>`).join("");
+}
+$("#days").addEventListener("change",e=>{const d=e.target.dataset.d;if(d){S.days[d]=e.target.checked;save();drawPlan()}});
+
+/* guide chips + numbers */
+$("#chips").innerHTML=Object.keys(CH).map((k,i)=>`<a href="#g-${k}">${i+1}. ${CH[k]}</a>`).join("");
+$("#numtab tbody").innerHTML=NUMS.map(n=>`<tr><td class="num">${n[0]}</td><td>${n[1]}</td></tr>`).join("");
+
+/* flashcards */
+const opts='<option value="">All topics</option>'+Object.keys(CH).map(k=>`<option value="${k}">${CH[k]}</option>`).join("");
+$("#fcTopic").innerHTML=opts;
+$("#tTopic").innerHTML=Object.keys(CH).map(k=>`<option value="${k}">${CH[k]}</option>`).join("");
+let deck=[],pos=0,flip=false;
+const cid=c=>CARDS.indexOf(c);
+function build(sh){
+  const t=$("#fcTopic").value,m=$("#fcMode").value;
+  deck=CARDS.filter(c=>(!t||c[0]===t)&&(m==="all"||(m==="again"&&S.cards[cid(c)]===0)||(m==="new"&&S.cards[cid(c)]===undefined)));
+  if(sh)deck=shuffle(deck);
+  pos=0;flip=false;showCard();
+}
+function showCard(){
+  const el=$("#fcCard");
+  if(!deck.length){el.className="card";el.innerHTML="<small>Nothing here</small>No cards match. Try another topic or switch to All cards.";$("#fcCount").textContent="";return}
+  const c=deck[pos],st=S.cards[cid(c)];
+  el.className="card"+(flip?" back":"");
+  el.innerHTML=`<small>${esc(CH[c[0]])} · ${flip?"Answer":"Question"}${st===1?" · Got it":st===0?" · Again":""}</small>${esc(flip?c[2]:c[1])}`;
+  $("#fcCount").textContent=`Card ${pos+1} of ${deck.length}`;
+  const per=Object.keys(CH).map(k=>{const all=CARDS.filter(c=>c[0]===k);const ok=all.filter(c=>S.cards[cid(c)]===1).length;return [CH[k],ok,all.length]});
+  $("#fcProg").innerHTML='<div class="brk">'+per.map(p=>`<span>${p[0]}</span><div class="bar"><i style="width:${p[1]/p[2]*100}%"></i></div><span class="muted">${p[1]}/${p[2]}</span>`).join("")+"</div>";
+}
+const move=d=>{if(!deck.length)return;pos=(pos+d+deck.length)%deck.length;flip=false;showCard()};
+const mark=v=>{if(!deck.length)return;S.cards[cid(deck[pos])]=v;save();move(1)};
+$("#fcCard").addEventListener("click",()=>{flip=!flip;showCard()});
+$("#fcNext").addEventListener("click",()=>move(1));
+$("#fcPrev").addEventListener("click",()=>move(-1));
+$("#fcGot").addEventListener("click",()=>mark(1));
+$("#fcAgain").addEventListener("click",()=>mark(0));
+$("#fcShuf").addEventListener("click",()=>build(true));
+$("#fcTopic").addEventListener("change",()=>build(false));
+$("#fcMode").addEventListener("change",()=>build(false));
+$("#fcReset").addEventListener("click",()=>{S.cards={};save();build(false)});
+document.addEventListener("keydown",e=>{
+  if(!$("#v-cards").classList.contains("on")||e.target.tagName==="SELECT")return;
+  if(e.key===" "){e.preventDefault();flip=!flip;showCard()}
+  if(e.key==="ArrowRight")move(1);
+  if(e.key==="ArrowLeft")move(-1);
+});
+build(false);
+
+/* test */
+let T=null,tick=null;
+function startTest(full,topic){
+  const pool=full?Q:Q.filter(q=>q[0]===topic);
+  const qs=shuffle(pool).slice(0,full?50:10).map(q=>{const order=shuffle([0,1,2,3]);return{c:q[0],s:q[1],o:order.map(i=>q[2][i]),a:order.indexOf(q[3]),w:q[4]}});
+  T={full,topic,qs,ans:qs.map(()=>null),flag:qs.map(()=>false),i:0,end:full?Date.now()+45*60000:0};
+  $("#tStart").hidden=true;$("#tRes").hidden=true;$("#tRun").hidden=false;
+  $("#tEnd").hidden=!full;$("#tFlag").hidden=!full;
+  clearInterval(tick);if(full)tick=setInterval(time,1000);
+  time();drawQ();
+}
+function time(){
+  if(!T||!T.full){$("#tTime").textContent="";return}
+  const left=Math.max(0,T.end-Date.now()),m=Math.floor(left/60000),s=Math.floor(left%60000/1000);
+  $("#tTime").textContent=`${m}:${String(s).padStart(2,"0")}`;
+  if(left<=0)finish();
+}
+function drawQ(){
+  const q=T.qs[T.i],a=T.ans[T.i],showAns=!T.full&&a!==null;
+  $("#tPos").textContent=`Question ${T.i+1} of ${T.qs.length} · ${CH[q.c]}`;
+  $("#tBar").style.width=(T.ans.filter(x=>x!==null).length/T.qs.length*100)+"%";
+  $("#tStem").textContent=q.s;
+  $("#tOpts").innerHTML=q.o.map((o,i)=>{let c="opt";if(a===i)c+=" sel";if(showAns&&i===q.a)c+=" right";if(showAns&&a===i&&i!==q.a)c+=" wrong";return`<button class="${c}" data-i="${i}" ${showAns?"disabled":""}>${"ABCD"[i]}. ${esc(o)}</button>`}).join("");
+  $("#tWhy").innerHTML=showAns?`<div class="why"><b>${a===q.a?"Correct.":"Not quite."}</b> ${esc(q.w)}</div>`:"";
+  $("#tNext").textContent=T.i===T.qs.length-1?(T.full?"Review":"See score"):"Next";
+  $("#tFlag").textContent=T.flag[T.i]?"Unflag":"Flag";
+  $("#tDots").innerHTML=T.full?T.qs.map((_,i)=>`<button class="${T.ans[i]!==null?"a":""}${i===T.i?" cur":""}${T.flag[i]?" f":""}" data-j="${i}" aria-label="Question ${i+1}">${i+1}</button>`).join(""):"";
+}
+$("#tOpts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;T.ans[T.i]=+b.dataset.i;drawQ()});
+$("#tDots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){T.i=+b.dataset.j;drawQ()}});
+$("#tNext").addEventListener("click",()=>{if(T.i<T.qs.length-1){T.i++;drawQ()}else if(!T.full)finish();else{const u=T.ans.indexOf(null);if(u>=0){T.i=u;drawQ()}else finish()}});
+$("#tBack").addEventListener("click",()=>{if(T.i>0){T.i--;drawQ()}});
+$("#tFlag").addEventListener("click",()=>{T.flag[T.i]=!T.flag[T.i];drawQ()});
+$("#tEnd").addEventListener("click",()=>{const u=T.ans.filter(x=>x===null).length;if(u&&!$("#tEnd").dataset.sure){$("#tEnd").dataset.sure=1;$("#tEnd").textContent=`${u} unanswered: finish anyway?`;return}finish()});
+function finish(){
+  clearInterval(tick);
+  $("#tEnd").textContent="Finish test";delete $("#tEnd").dataset.sure;
+  const score=T.qs.filter((q,i)=>T.ans[i]===q.a).length,n=T.qs.length,pass=score/n>=0.9;
+  S.hist.unshift({full:T.full,topic:T.topic||"",score,n,d:new Date().toLocaleDateString("en-GB")});S.hist=S.hist.slice(0,30);save();
+  const by={};T.qs.forEach((q,i)=>{by[q.c]=by[q.c]||[0,0];by[q.c][1]++;if(T.ans[i]===q.a)by[q.c][0]++});
+  const wrong=T.qs.map((q,i)=>[q,T.ans[i]]).filter(x=>x[1]!==x[0].a);
+  $("#tRun").hidden=true;
+  const r=$("#tRes");r.hidden=false;
+  r.innerHTML=`<h2>${T.full?"Full mock result":"Topic quiz: "+esc(CH[T.topic])}</h2>
+   <div class="res" style="color:var(${pass?"--green":"--red"})">${score} / ${n}</div>
+   <p style="font-size:19px;font-weight:600">${pass?"Pass standard (90%+).":"Below the 90% pass standard."} ${T.full?(pass?"Keep it up: aim for 48+ before the real test.":"Re-read the chapters below, then try again."):""}</p>
+   <h3>By topic</h3><div class="brk">${Object.keys(by).map(k=>`<a href="#g-${k}">${esc(CH[k])}</a><div class="bar"><i style="width:${by[k][0]/by[k][1]*100}%;background:var(${by[k][0]/by[k][1]>=.9?"--green":"--red"})"></i></div><span>${by[k][0]}/${by[k][1]}</span>`).join("")}</div>
+   <h3>${wrong.length?"Questions to review":"No mistakes"}</h3>
+   ${wrong.map(([q,a])=>`<div class="why"><b>${esc(q.s)}</b><br>${a===null?"Not answered":"You said: "+esc(q.o[a])}<br><span style="color:var(--green);font-weight:600">Answer: ${esc(q.o[q.a])}</span><br><span class="muted">${esc(q.w)}</span></div>`).join("")}
+   <div class="row" style="margin-top:16px"><button class="pri" id="tAgain">Back to tests</button></div>`;
+  $("#tAgain").addEventListener("click",()=>{r.hidden=true;$("#tStart").hidden=false;drawHist()});
+  T=null;window.scrollTo(0,0);
+}
+function drawHist(){
+  if(!S.hist.length)return;
+  $("#tHist").innerHTML='<div class="scroll"><table><thead><tr><th>Date</th><th>Test</th><th>Score</th></tr></thead><tbody>'+S.hist.map(h=>`<tr><td>${esc(h.d)}</td><td>${h.full?"Full mock":esc(CH[h.topic]||"Topic")}</td><td style="font-weight:600;color:var(${h.score/h.n>=.9?"--green":"--red"})">${h.score}/${h.n}</td></tr>`).join("")+"</tbody></table></div>";
+}
+$("#tFull").addEventListener("click",()=>startTest(true));
+$("#tQuiz").addEventListener("click",()=>startTest(false,$("#tTopic").value));
+drawHist();
+route();
+}
+</script>
+</body>
+</html>
